@@ -1,0 +1,1 @@
+{"extends":"./tsconfig.json","include":["next-env.d.ts","app/**/*.ts","app/**/*.tsx","components/**/*.ts","components/**/*.tsx","lib/**/*.ts","hooks/**/*.ts","worker/**/*.ts"],"exclude":["node_modules","outputs","output","videos"]}
