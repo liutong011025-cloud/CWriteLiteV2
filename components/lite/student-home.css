@@ -1,0 +1,365 @@
+.student-home {
+  --home-text: #473426;
+  --home-gold: #a77343;
+  --home-paper: #fff8e7;
+  width: 100%;
+  min-height: 100dvh;
+  color: var(--home-text);
+  background: #f7efd9;
+  font-family: Nunito, "Trebuchet MS", Arial, sans-serif;
+}
+
+.student-home-scene {
+  position: relative;
+  isolation: isolate;
+  aspect-ratio: 1672 / 903;
+  container-type: inline-size;
+  background: #8acadc;
+}
+
+.student-home-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  user-select: none;
+  pointer-events: none;
+}
+
+.student-home-hotspots {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.student-home-hotspot,
+.student-home-account-button {
+  position: absolute;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.student-home-hotspot {
+  pointer-events: auto;
+}
+
+.student-home button:focus-visible {
+  outline: 3px solid #57442c;
+  outline-offset: 3px;
+}
+
+.student-home-hotspot:focus-visible,
+.student-home-account-button:focus-visible {
+  outline: 3px dashed #fffbd3 !important;
+  outline-offset: -4px !important;
+  border-radius: 10px;
+}
+
+.student-home-sign,
+.student-home-bear,
+.student-home-bubble {
+  position: absolute;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.student-home-sign {
+  display: grid;
+  place-items: center;
+  color: #4f321e;
+  font-size: clamp(9px, 1.08cqw, 21px);
+  font-weight: 900;
+  line-height: 1.1;
+  text-align: center;
+  white-space: nowrap;
+  isolation: isolate;
+}
+
+/* Keep the painted frame visible. Cover only the text printed on the wood. */
+.student-home-sign::before {
+  position: absolute;
+  z-index: -1;
+  inset: 13% 3%;
+  content: "";
+  background: linear-gradient(176deg, var(--sign-light, #e7cc9f), var(--sign-tone, #e6c89b) 55%, var(--sign-light, #e7cc9f));
+  mask-image: linear-gradient(to right, transparent, #000 5%, #000 95%, transparent),
+    linear-gradient(to bottom, transparent, #000 13%, #000 87%, transparent);
+  mask-composite: intersect;
+}
+
+.student-home-sign[data-place="writing"] {
+  --sign-light: #e7cb9d;
+  --sign-tone: #e6ca9c;
+  font-size: clamp(11px, 1.26cqw, 25px);
+}
+
+.student-home-sign[data-place="journey"] {
+  --sign-light: #ebd2a8;
+  --sign-tone: #ebd0a6;
+}
+
+.student-home-sign[data-place="idea"],
+.student-home-sign[data-place="backpack"],
+.student-home-sign[data-place="garden"] {
+  font-size: clamp(8px, .92cqw, 17px);
+}
+
+.student-home-bear {
+  height: auto;
+  filter: drop-shadow(0 4px 4px #4e3d3160);
+  animation: student-home-arrival 180ms ease-out both;
+}
+
+@keyframes student-home-arrival {
+  from { opacity: .65; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.student-home-bubble {
+  margin: 0;
+  border: 2px solid #bc9868;
+  border-radius: 15px;
+  padding: .6em .7em;
+  background: var(--home-paper);
+  color: var(--home-text);
+  box-shadow: 0 3px 0 #63472b32;
+  font-size: clamp(11px, 1.16cqw, 19px);
+  font-weight: 800;
+  line-height: 1.3;
+  text-align: center;
+}
+
+.student-home-music,
+.student-home-mailbox,
+.student-home-account {
+  position: absolute;
+  z-index: 3;
+  top: 4.2%;
+}
+
+.student-home-music,
+.student-home-mailbox {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  border: 1px solid var(--home-gold);
+  background: var(--home-paper);
+  color: var(--home-text);
+  box-shadow: 0 2px 3px #523b2940;
+  cursor: pointer;
+}
+
+.student-home-music {
+  right: 7.4%;
+  width: max(3.5%, 33px);
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+.student-home-music svg { width: 54%; height: 54%; }
+
+.student-home-mailbox {
+  right: max(12%, 77px);
+  padding: .45em .8em;
+  border-radius: 999px;
+  font-size: clamp(12px, 1.1cqw, 18px);
+  font-weight: 900;
+}
+
+.student-home-account {
+  top: 3.45%;
+  right: 1.9%;
+  width: max(4.6%, 34px);
+  aspect-ratio: 1;
+}
+
+.student-home-account-button { inset: 0; width: 100%; height: 100%; }
+
+.student-home-menu {
+  position: absolute;
+  right: 0;
+  top: 100%;
+  border: 1px solid var(--home-gold);
+  border-radius: 10px;
+  padding: 5px;
+  background: var(--home-paper);
+  box-shadow: 0 4px 12px #523b2938;
+  white-space: nowrap;
+}
+
+.student-home-menu button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  padding: 9px 13px;
+  color: var(--home-text);
+  background: transparent;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.student-home-mobile-nav { display: none; }
+
+.student-home-workshop {
+  max-width: 1450px;
+  margin-inline: auto;
+  padding: clamp(22px, 3vw, 42px) clamp(16px, 4vw, 56px) 46px;
+}
+
+.student-home-workshop-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 22px;
+  margin-bottom: 17px;
+}
+
+.student-home-workshop-heading h1 {
+  margin: 0;
+  color: #433826;
+  font-family: Georgia, serif;
+  font-size: clamp(24px, 2.6vw, 37px);
+  font-weight: 700;
+}
+
+.student-home-continue {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  min-width: 0;
+  max-width: min(100%, 330px);
+  border: 1px solid #416144;
+  border-radius: 10px;
+  padding: 9px 14px;
+  background: #496747;
+  color: #fff9e7;
+  line-height: 1.25;
+  text-align: left;
+  cursor: pointer;
+}
+
+.student-home-continue > span { min-width: 0; }
+.student-home-continue svg { flex-shrink: 0; }
+.student-home-continue small { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.student-home-steps {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.student-home-steps li {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #dfcaa2;
+  border-radius: 13px;
+  padding: 15px 13px 12px;
+  background: #fffaf0;
+  box-shadow: 0 2px 0 #d6c29260;
+}
+
+.student-home-step-icon { margin-bottom: 8px; color: #795633; }
+.student-home-steps h2 { margin: 0 0 6px; font-size: 17px; font-weight: 900; line-height: 1.2; }
+.student-home-steps p { flex: 1; margin: 0 0 8px; font-size: 14px; line-height: 1.4; }
+
+.student-home-steps button {
+  display: inline-flex;
+  align-items: center;
+  align-self: flex-start;
+  gap: 5px;
+  border: 0;
+  padding: 5px 0;
+  background: transparent;
+  color: #38583b;
+  font-size: 13.5px;
+  font-weight: 900;
+  text-align: left;
+  cursor: pointer;
+}
+
+.student-home-steps button:hover { text-decoration: underline; }
+.student-home-steps button svg { flex-shrink: 0; }
+
+.idea-backpack-status {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 16px;
+  color: #513724;
+  background: #fff1cf;
+  font-weight: 700;
+}
+
+.idea-backpack-status button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border: 1px solid #956947;
+  border-radius: 8px;
+  background: #fffaf0;
+}
+
+@media (max-width: 760px) {
+  .student-home-hotspots, .student-home-sign, .student-home-bear, .student-home-bubble { display: none; }
+  .student-home-steps { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .student-home-mobile-nav {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 8px;
+    padding: 12px 16px 0;
+  }
+  .student-home-mobile-nav > * {
+    display: grid;
+    align-content: center;
+    min-height: 45px;
+    border: 1px solid #bc9868;
+    border-radius: 8px;
+    padding: 6px;
+    background: var(--home-paper);
+    color: var(--home-text);
+    font-size: 13px;
+    line-height: 1.2;
+    font-weight: 850;
+    text-align: center;
+  }
+  .student-home-mobile-nav button { cursor: pointer; }
+
+  main:is([data-stage="home"], [data-stage="word-maze"]) ~ .site-footer { height: auto; }
+  main:is([data-stage="home"], [data-stage="word-maze"]) ~ .site-footer .footer-content {
+    position: relative;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 8px 12px;
+    padding: 12px 16px;
+  }
+  main:is([data-stage="home"], [data-stage="word-maze"]) ~ .site-footer .footer-credit {
+    order: 1;
+    flex: 0 0 100%;
+    margin: 0;
+    text-align: left;
+  }
+  main:is([data-stage="home"], [data-stage="word-maze"]) ~ .site-footer .footer-notice p { max-width: calc(100vw - 36px); }
+}
+
+@media (max-width: 480px) {
+  .student-home-account { top: 2%; right: 1.25%; }
+  .student-home-account-button { border: 1px solid var(--home-gold); border-radius: 50%; background: var(--home-paper); }
+  .student-home-account-button::before { content: '⚙'; font-size: 19px; }
+  .student-home-music { right: 43px; top: 2%; }
+  .student-home-mailbox { display: none; }
+  .student-home-steps { grid-template-columns: 1fr; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .student-home-bear { animation: none; }
+}

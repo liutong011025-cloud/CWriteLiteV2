@@ -1,0 +1,245 @@
+{
+  "format": "cwrite-course-pack",
+  "version": 1,
+  "title": "Primary Longman Elect 4A",
+  "edition": "Second edition",
+  "source": "https://elect2e-promo.pearson.com.hk/wp-content/uploads/2022/11/01_plet2e_toc_1a_6b.pdf#page=13",
+  "level": "Primary 4",
+  "region": "Hong Kong",
+  "chapters": [
+    {
+      "module": "Hobbies",
+      "chapter": 1,
+      "name": "My favourite activities",
+      "pages": "2–12",
+      "grammar": "Like + verb-ing and adverbs of frequency (often, sometimes, never).",
+      "example": "I like drawing birds. I often draw at the park after school.",
+      "words": [
+        "go cycling",
+        "go ice-skating",
+        "visit the library",
+        "play volleyball"
+      ],
+      "checks": [
+        "Name an activity and give a personal detail.",
+        "Show how often someone does the activity.",
+        "Show how the characters make room for each other’s interests."
+      ],
+      "story": {
+        "title": "The club with two members",
+        "prompt": "Your character starts an after-school club. Only one pupil comes, and they enjoy very different things. Write how they decide what their new club will do.",
+        "plan": [
+          "Introduce the club and both characters.",
+          "Show why their first plan does not work.",
+          "Show what they decide to try together."
+        ],
+        "hint": "What does each character like doing? How often do they get to do it?"
+      },
+      "drama": {
+        "title": "A place for me at the club fair",
+        "prompt": "At a school club fair, one friend likes cycling and another likes drawing. Write a short scene in which they ask about each other’s hobbies and choose something to try together.",
+        "plan": [
+          "Set the scene at the club fair.",
+          "Have each friend ask and answer a question.",
+          "End with an invitation or a shared plan."
+        ],
+        "hint": "How could one friend ask what the other likes doing in their spare time?"
+      }
+    },
+    {
+      "module": "Hobbies",
+      "chapter": 2,
+      "name": "Shows we like",
+      "pages": "13–23",
+      "grammar": "Use too for shared likes, either for shared dislikes, both … and for two choices, and or in negative sentences.",
+      "example": "I like cartoons. Sam likes them too. We don’t watch game shows or sports shows.",
+      "words": [
+        "cartoon",
+        "documentary",
+        "game show",
+        "exciting"
+      ],
+      "checks": [
+        "Give each character a clear opinion.",
+        "Use one language pattern to show agreement.",
+        "End with a choice that considers both people."
+      ],
+      "story": {
+        "title": "One screen, two wishes",
+        "prompt": "Two cousins can watch one programme before dinner. They disagree at first. Tell the story of how they find a programme they both want to watch.",
+        "plan": [
+          "Show what each cousin wants to watch.",
+          "Find one thing they agree about.",
+          "Explain their final choice."
+        ],
+        "hint": "What do the cousins both like? Could that help them agree on one show?"
+      },
+      "drama": {
+        "title": "The Friday film club",
+        "prompt": "Two pupils are choosing a programme for the class. Write their discussion. Let them agree on one thing they like and one thing they do not like before they make their decision.",
+        "plan": [
+          "Offer two possible programmes.",
+          "Show agreement and disagreement in the dialogue.",
+          "Announce the class choice."
+        ],
+        "hint": "If both pupils dislike the same show, what could the second pupil say using “either”?"
+      }
+    },
+    {
+      "module": "Choosing food and drinks",
+      "chapter": 3,
+      "name": "At the supermarket",
+      "pages": "24–34",
+      "grammar": "Use quantity phrases and comparative or superlative adjectives to compare shopping choices.",
+      "example": "This loaf of bread is cheaper than that one. The small jar is the cheapest.",
+      "words": [
+        "a loaf of bread",
+        "a jar of honey",
+        "a packet of raisins",
+        "a carton of soya milk"
+      ],
+      "checks": [
+        "Say how much of something the characters need.",
+        "Compare two options with a reason.",
+        "Show how the characters solve the shopping problem."
+      ],
+      "story": {
+        "title": "The picnic basket challenge",
+        "prompt": "Your group has HK$60 for picnic snacks. One price surprises your character. Tell how the group changes its shopping list and still finds something to share.",
+        "plan": [
+          "Make a short list of things to buy.",
+          "Introduce a problem with the price.",
+          "Show which items the group chooses and why."
+        ],
+        "hint": "What are two items the group could compare? What will fit their budget?"
+      },
+      "drama": {
+        "title": "What can we buy for HK$60?",
+        "prompt": "Write a scene between two shoppers and a shopkeeper. The shoppers have HK$60 and need to find a snack and a drink to share.",
+        "plan": [
+          "Have the shoppers ask about prices.",
+          "Compare two options aloud.",
+          "Choose an amount and agree what to buy."
+        ],
+        "hint": "What could the shopkeeper suggest if one item is too expensive?"
+      }
+    },
+    {
+      "module": "Choosing food and drinks",
+      "chapter": 4,
+      "name": "Eating out",
+      "pages": "35–45",
+      "grammar": "Ask with “What would you like?” and “Which would you like … or …?” Use better, best, worse or worst to compare.",
+      "example": "Which would you like, soup or noodles? I’d like noodles, please.",
+      "words": [
+        "noodles",
+        "salad",
+        "mango pudding",
+        "spicy"
+      ],
+      "checks": [
+        "Ask what someone would like politely.",
+        "Give a clear choice between two options.",
+        "Show how the characters respond when the first choice is unavailable."
+      ],
+      "story": {
+        "title": "A surprise at the café",
+        "prompt": "Start your story with a surprise at a café. The dish your character came for has sold out. Tell how they help a friend choose something else and end the meal on a happy note.",
+        "plan": [
+          "Open with the surprise at the café.",
+          "Compare two dishes still on the menu.",
+          "Show what makes the meal memorable."
+        ],
+        "hint": "What surprising line could the waiter say at the very start of your story?"
+      },
+      "drama": {
+        "title": "A change to the menu",
+        "prompt": "In a Hong Kong café, a server tells two friends that their favourite dish is sold out. Write a short scene in which they ask about the alternatives and order politely.",
+        "plan": [
+          "Introduce the server and the two friends.",
+          "Ask about two alternatives and compare them.",
+          "End with the new order."
+        ],
+        "hint": "What two dishes could the server offer with a “Which would you like …?” question?"
+      }
+    },
+    {
+      "module": "Changes",
+      "chapter": 5,
+      "name": "Now and then",
+      "pages": "46–56",
+      "grammar": "Ask and answer past-tense questions with was / were. Use anybody, everybody or nobody to talk about people in general.",
+      "example": "Were there any tall buildings near the old ferry pier? No, there weren’t.",
+      "words": [
+        "ferry pier",
+        "market stall",
+        "shopping centre",
+        "smartphone"
+      ],
+      "checks": [
+        "Make it clear which details belong to the past and which belong to today.",
+        "Use was or were to match the thing described.",
+        "Show what a place means to one character."
+      ],
+      "story": {
+        "title": "A postcard from another time",
+        "prompt": "Your character finds an old postcard of a place they know in Hong Kong. Tell what looks different today and what happens when a relative sees the postcard.",
+        "plan": [
+          "Describe one detail on the old postcard.",
+          "Compare it with the same place today.",
+          "Reveal why the place matters to the relative."
+        ],
+        "hint": "What was there in the old picture? What is in the same spot today?"
+      },
+      "drama": {
+        "title": "Ask a neighbour about the old pier",
+        "prompt": "A pupil interviews a neighbour about an old ferry pier. Show the pupil asking about something they can see there today, and the neighbour sharing one memory.",
+        "plan": [
+          "Give the pupil a reason to ask.",
+          "Use a past-tense question and answer.",
+          "End with a detail the pupil did not expect."
+        ],
+        "hint": "Could your pupil start by asking “Was there …?” or “Were there any …?”"
+      }
+    },
+    {
+      "module": "Changes",
+      "chapter": 6,
+      "name": "When I was little",
+      "pages": "57–67",
+      "grammar": "Use could or couldn’t for past abilities. Add by myself, by herself or another reflexive form to show someone did it without help.",
+      "example": "I couldn’t tie my shoelaces when I was little. Now I can tie them by myself.",
+      "words": [
+        "tie my shoelaces",
+        "pack my school bag",
+        "climb the stairs",
+        "practise"
+      ],
+      "checks": [
+        "Show an ability before and after practice.",
+        "Use could or couldn’t for the earlier time.",
+        "Explain what helped the character improve."
+      ],
+      "story": {
+        "title": "The first time I could do it",
+        "prompt": "Write about a small thing your character once found hard. Start with a specific memory, show what the character tried, and end with the first time they could do it alone.",
+        "plan": [
+          "Introduce the memory and what felt hard.",
+          "Describe one attempt and what changed.",
+          "Show the character doing it independently."
+        ],
+        "hint": "What could your character do by the end that they couldn’t do at the start?"
+      },
+      "drama": {
+        "title": "Let me try once more",
+        "prompt": "Write two short scenes. In the first, a child needs help to do something. In the second, the older child shows a friend how far they have come.",
+        "plan": [
+          "Choose an action the child finds difficult.",
+          "Use dialogue or a thought to show practice.",
+          "In the last scene, have the child explain what they can now do alone."
+        ],
+        "hint": "What might your character say to show the difference between “I couldn’t” and “I can”?"
+      }
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+.adventure-world-page{max-width:1600px;margin:0 auto;padding:12px 18px 40px;color:#554225}
+.adventure-world-heading{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin:0 0 12px}
+.adventure-world-heading h1{font-size:clamp(22px,2.4vw,34px);margin:0;color:#5d4b30}.adventure-world-heading p{margin:2px 0;font-size:14px}
+.adventure-world-heading>button,.adventure-drafts button{background:#fff9e9;border:2px solid #bba16e;border-radius:12px;padding:9px 14px;color:#614b2e;font-weight:700;cursor:pointer}
+.adventure-world{position:relative;aspect-ratio:1672/941;border:6px solid #b99761;border-radius:22px;overflow:hidden;box-shadow:0 5px 15px #6d593d44;background:#2689aa}
+.adventure-world>img{display:block;width:100%;height:100%;object-fit:fill}
+.adventure-water-glimmer{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at 41% 53%,#fff6 0,transparent 10%),radial-gradient(ellipse at 8% 38%,#fff4 0,transparent 8%);mix-blend-mode:soft-light;animation:adventure-glimmer 6s ease-in-out infinite alternate}
+@keyframes adventure-glimmer{from{opacity:.15}to{opacity:.8}}
+.adventure-nature-motion{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}.adventure-wave{fill:none;stroke:#e1ffff;stroke-width:2;stroke-linecap:round;opacity:.48;animation:adventure-wave-motion 4s ease-in-out infinite alternate}.adventure-leaves{fill:#b6d867;opacity:.72;transform-origin:55% 20%;animation:adventure-leaf-motion 4s ease-in-out infinite alternate}
+@keyframes adventure-wave-motion{from{transform:translateX(-4px);opacity:.2}to{transform:translateX(5px);opacity:.7}}@keyframes adventure-leaf-motion{from{transform:rotate(-2deg)}to{transform:rotate(2deg)}}
+.adventure-topic-position{position:absolute;transform:translate(-50%,-50%);z-index:1;display:flex;align-items:center;justify-content:center}
+.adventure-cloud{position:absolute;width:clamp(95px,16vw,220px);height:clamp(52px,9vw,125px);border-radius:50%;background:radial-gradient(ellipse at 48% 58%,rgba(255,255,255,.65) 5%,rgba(245,249,255,.51) 42%,rgba(245,249,255,0) 73%),radial-gradient(ellipse at 27% 60%,rgba(255,255,255,.55),transparent 65%),radial-gradient(ellipse at 73% 57%,rgba(255,255,255,.55),transparent 65%);filter:blur(2px);pointer-events:none;animation:adventure-cloud-drift 5s ease-in-out infinite alternate}
+@keyframes adventure-cloud-drift{from{transform:translateX(-5px)}to{transform:translateX(6px)}}
+.adventure-sign{position:relative;z-index:2;display:block;max-width:clamp(76px,10vw,135px);min-width:70px;padding:5px 7px;border:2px solid #76502b;border-radius:7px;background:linear-gradient(#eed2a0,#c7985a);box-shadow:0 3px 0 #7e582d,0 5px 7px #42341b55;color:#4a2f1b;text-align:center;font-family:inherit;font-size:clamp(9px,.82vw,13px);font-weight:800;line-height:1.12;cursor:pointer;transition:transform .18s ease,filter .18s ease;white-space:normal}
+.adventure-cloud.revealing{animation:adventure-cloud-reveal 1.2s ease forwards}
+@keyframes adventure-cloud-reveal{from{opacity:1;transform:translateX(0) scale(1)}to{opacity:0;transform:translateX(25px) scale(1.2)}}
+.adventure-sign:hover,.adventure-sign:focus-visible{transform:scale(1.12);filter:brightness(1.1);z-index:4}.adventure-sign.locked{opacity:.8;cursor:not-allowed}.adventure-sign small{display:block;font-size:.8em}
+.adventure-farm-sign{position:absolute;transform:translate(-50%,-50%)}.adventure-farm-sign:hover,.adventure-farm-sign:focus-visible{transform:translate(-50%,-50%) scale(1.12)}
+.adventure-drafts{margin-top:18px}.adventure-drafts h2{font-size:19px}.adventure-drafts>div{display:flex;gap:8px;flex-wrap:wrap}
+.adventure-draft-item{display:inline-flex;align-items:center;gap:3px}
+.adventure-modal-backdrop{position:fixed;inset:0;z-index:999;display:flex;align-items:center;justify-content:center;padding:12px;background:#221b16aa}
+.adventure-choice{position:relative;width:min(100%,1000px);aspect-ratio:1672/941}.adventure-choice-base{width:100%;height:100%;display:block}
+.adventure-choice button{position:absolute;padding:0;border:0;background:transparent;cursor:pointer;transition:transform .18s ease}.adventure-choice button:hover,.adventure-choice button:focus-visible{transform:scale(1.06)}.adventure-choice button img{width:100%;height:100%;object-fit:contain;display:block}
+.adventure-choice-story{left:8%;top:31%;width:33%;height:58%}.adventure-choice-drama{left:40%;top:31%;width:33%;height:58%}.adventure-choice-close{right:7%;top:9%;width:6%;height:10%}.adventure-choice-topic{position:absolute;top:27%;left:12%;width:58%;color:#7b5a37;text-align:center;font-weight:800;font-size:clamp(10px,1.5vw,19px)}
+.adventure-result{max-height:90vh;overflow:auto;width:min(100%,500px);padding:24px 30px;background:#fff9e9;border:5px solid #bb9863;border-radius:20px;box-shadow:0 12px 50px #251b1580;text-align:center;color:#594328}.adventure-result h2{font-size:28px;margin:0}.adventure-result-stars{color:#e8b933;font-size:38px}.adventure-result blockquote{margin:16px 0;padding:14px;border-radius:12px;background:#f0eaf7;color:#554769}.adventure-result small{display:block;margin-bottom:14px}.adventure-result>button{margin-top:12px}
+.adventure-score-list{text-align:left;display:grid;gap:7px;margin:20px 0}.adventure-score-list>div{display:flex;justify-content:space-between;gap:12px}.adventure-score-list>div>span:last-child{white-space:nowrap;color:#e1a72b;font-size:21px}.adventure-score-list i{font-style:normal;color:#aa9874}
+.adventure-current-topic{background:#fff4d9;color:#6c502c;border-radius:15px;padding:5px 10px;font-size:12px;font-weight:800;white-space:nowrap}
+@media(max-width:700px){.adventure-world-page{padding:8px}.adventure-world-heading p{display:none}.adventure-world{border-width:3px;border-radius:12px}.adventure-sign{min-width:48px;padding:3px 4px;font-size:clamp(7px,1.4vw,10px);border-width:1px;box-shadow:0 2px 0 #7e582d}.adventure-current-topic{font-size:10px;white-space:normal}.adventure-result{padding:18px}}
+@media(prefers-reduced-motion:reduce){.adventure-water-glimmer,.adventure-cloud,.adventure-wave,.adventure-leaves{animation:none}.adventure-sign,.adventure-choice button{transition:none}}
+
+/* The existing wooden app bar is the map's only header. */
+main[data-stage="map"].lite-stage{height:100dvh;min-height:0;padding:0}
+main[data-stage="map"] .storybook-app,main[data-stage="map"] .story-shell{height:100%;min-height:0}
+main[data-stage="map"] .story-shell{border-radius:0}
+main[data-stage="map"] .story-shell-body{height:calc(100% - 87px);min-height:0}
+main[data-stage="map"] .story-content{height:100%;padding:0}
+main[data-stage="map"] .adventure-world-page{height:100%;max-width:none;margin:0;padding:0;overflow:auto;overscroll-behavior:contain}
+main[data-stage="map"] .adventure-world{width:max(100%,calc((100dvh - 87px) * 1.7768));height:auto;aspect-ratio:1672/941;border-width:0;border-radius:0}
+.local-preview-banner + main[data-stage="map"].lite-stage{height:calc(100dvh - 26px)}
+.adventure-sign{max-width:clamp(110px,12vw,170px);min-width:90px;padding:7px 10px;font-size:clamp(12px,1.15vw,17px)}
+.adventure-cloud{position:absolute;z-index:1;width:37%;height:38%;min-width:200px;min-height:120px;transform:translate(-50%,-50%);border-radius:0;background-image:url('/adventure/cloud-bank.webp'),url('/adventure/cloud-bank.webp'),url('/adventure/cloud-bank.webp');background-position:50% 24%,0% 75%,100% 75%;background-size:95% auto,70% auto,70% auto;background-repeat:no-repeat;filter:none;opacity:.96;animation:adventure-cloud-drift-full 7s ease-in-out infinite alternate}
+@keyframes adventure-cloud-drift-full{from{transform:translate(calc(-50% - 5px),-50%)}to{transform:translate(calc(-50% + 6px),-50%)}}
+.adventure-cloud.revealing{animation:adventure-cloud-reveal-full 1.2s ease forwards}
+@keyframes adventure-cloud-reveal-full{from{opacity:1;transform:translate(-50%,-50%) scale(1)}to{opacity:0;transform:translate(calc(-50% + 25px),-50%) scale(1.2)}}
+@media(max-width:700px){.adventure-sign{min-width:65px;max-width:115px;font-size:11px;padding:5px}.adventure-cloud{min-width:110px;min-height:70px}}
+@media(prefers-reduced-motion:reduce){.adventure-cloud{animation:none}}
+
+/* Fit the whole map beside the student's progress without distorting it. */
+main[data-stage="map"] .story-shell{display:flex;flex-direction:column}
+main[data-stage="map"] .story-shell-body{height:auto;flex:1;min-height:0}
+main[data-stage="map"] .adventure-world-page{display:flex;overflow:hidden}
+.adventure-map-frame{flex:1;min-width:0;height:100%;display:flex;align-items:center;justify-content:center;overflow:hidden;container-type:size;background:#246f91}
+main[data-stage="map"] .adventure-world{flex:none;width:min(100cqw,calc(100cqh * 1.77683));height:auto;aspect-ratio:1672/941}
+.adventure-cloud.cloud-variation-1{width:44%;height:35%;opacity:.92;animation-duration:8s}
+.adventure-cloud.cloud-variation-2{width:40%;height:40%;opacity:.98;filter:brightness(1.03);animation-duration:10s}
+.adventure-cloud.cloud-variation-3{width:47%;height:36%;opacity:.88;filter:brightness(.96);animation-duration:9s}
+.adventure-cloud.cloud-variation-4{width:35%;height:43%;opacity:.96;filter:brightness(1.05);animation-duration:11s}
+.adventure-cloud.cloud-variation-5{width:44%;height:40%;opacity:.9;filter:brightness(.98);animation-duration:8.5s}
+.adventure-cloud.cloud-variation-6{width:40%;height:36%;opacity:.98;animation-duration:9.5s}
+.adventure-progress{flex:0 0 clamp(215px,22vw,310px);min-width:0;height:100%;padding:clamp(12px,1.4vw,22px);display:flex;flex-direction:column;gap:clamp(8px,1.2vh,14px);color:#5e4b36;background:repeating-linear-gradient(0deg,#fffdf411 0 5px,#e8d5ad20 6px 7px),linear-gradient(135deg,#fbf3de,#f4e7c8);border-left:3px solid #c5a678;box-shadow:inset 3px 0 10px #9c784023;overflow:auto}
+.adventure-progress-heading{display:flex;align-items:center;gap:10px}.adventure-progress-heading>span{font-size:31px;color:#cfaa59}.adventure-progress-heading h2{margin:0;font-size:clamp(17px,1.45vw,23px);line-height:1.1;color:#62506b}.adventure-progress-heading p{margin:4px 0 0;font-size:12px;color:#8b7758}
+.adventure-progress-bars{display:grid;gap:clamp(8px,1.7vh,16px)}.adventure-progress-item{min-width:0}.adventure-progress-label{display:flex;align-items:center;justify-content:space-between;gap:4px;font-size:clamp(11px,.86vw,14px);font-weight:800;line-height:1.15}.adventure-progress-label b{color:#a48241;white-space:nowrap}
+.adventure-progress-track{height:17px;position:relative;overflow:visible;margin-top:5px;border:2px solid #c3a97a;border-radius:12px;background:#e6d6b6;box-shadow:inset 0 2px 3px #7b623722}.adventure-progress-fill{position:absolute;inset:1px auto 1px 1px;border-radius:9px;transition:width 1.3s ease;background:linear-gradient(#f8d878,#e7aa3d);box-shadow:inset 0 2px 0 #ffffff70}.fill-1{background:linear-gradient(#d9beee,#ab84cf)}.fill-2{background:linear-gradient(#a8d6b3,#6db584)}.fill-3{background:linear-gradient(#acd9e7,#75b8c9)}.fill-4{background:linear-gradient(#f2bdac,#de8b71)}
+.adventure-progress-sparks{position:absolute;left:0;top:-12px;color:#ffd858;font-size:20px;white-space:nowrap;text-shadow:0 0 8px #fff,0 0 12px #efbd43;pointer-events:none;animation:adventure-stars-fly 1.6s ease-out forwards}
+@keyframes adventure-stars-fly{0%{opacity:0;transform:translate(-25px,-35px) scale(1.5)}20%{opacity:1}75%{opacity:1}100%{opacity:0;transform:translate(140px,3px) scale(.35)}}
+.adventure-progress-caption{margin:0;font-size:10px;color:#907a5a}.adventure-encouragement{margin-top:auto;display:flex;align-items:flex-end;gap:8px;padding:10px;border:2px solid #d8c6a2;border-radius:15px;background:#fffaf0cc}.adventure-encouragement img{width:clamp(58px,6vw,90px);height:auto;flex:none}.adventure-encouragement b{font-size:13px;color:#77628f}.adventure-encouragement p{margin:3px 0 0;font-size:clamp(11px,.85vw,13px);line-height:1.3;color:#625572}
+@media(max-width:700px){.adventure-progress{flex-basis:165px;padding:8px;gap:7px}.adventure-progress-heading>span{font-size:21px}.adventure-progress-heading h2{font-size:15px}.adventure-progress-heading p{font-size:10px}.adventure-progress-label{font-size:10px}.adventure-progress-track{height:13px;margin-top:3px}.adventure-progress-bars{gap:9px}.adventure-encouragement{padding:6px;display:block}.adventure-encouragement img{width:45px;float:right}.adventure-encouragement p{font-size:10px}}
+@media(max-height:600px){.adventure-progress-bars{gap:6px}.adventure-encouragement{padding:5px}.adventure-encouragement img{width:45px}.adventure-progress-caption{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.adventure-progress-fill{transition:none}.adventure-progress-sparks{animation:none;display:none}}
+main[data-stage="map"] .adventure-world{z-index:1;border:9px ridge #5c351b;border-radius:12px;background:repeating-linear-gradient(12deg,#4c2b16 0 7px,#6b3d20 8px 12px,#754926 13px 16px,#4b2915 18px 22px);box-shadow:0 4px 12px #1d2c2d88,inset 0 0 0 2px #a46c36}
+.adventure-map-frame{position:relative}
+.adventure-map-frame::before{content:'';position:absolute;inset:-18px;background:url('/adventure/world.webp') center/cover no-repeat;filter:blur(12px) brightness(.78);pointer-events:none}
+.adventure-topic-position,.adventure-farm-sign{z-index:3}
+
+/* A warm paper surround and a slim, layered walnut frame. */
+.adventure-map-frame{background:repeating-linear-gradient(0deg,#fffdf111 0 5px,#c9ad7820 6px 7px),linear-gradient(135deg,#faf2de,#eadbb9)}
+.adventure-map-frame::before{display:none}
+main[data-stage="map"] .adventure-world{border:6px solid #68401f;border-radius:10px;background:#68401f;box-shadow:0 0 0 2px #c7a16a,0 4px 0 #3c2415,0 8px 14px #6b503b40,inset 0 0 0 2px #b48450}
+.adventure-encouragement{margin-top:auto;display:flex;align-items:center;gap:9px;padding:8px 0;border:0;background:transparent}
+.adventure-encouragement img{width:clamp(75px,7.2vw,112px);height:auto;flex:none;filter:drop-shadow(0 3px 2px #7e674333)}
+.adventure-encouragement-bubble{position:relative;min-width:0;flex:1;padding:12px 13px;border:2px solid #c2aed7;border-radius:15px;background:#fbf7ff;box-shadow:0 3px 0 #9c83b533}
+.adventure-encouragement-bubble::before{content:'';position:absolute;left:-8px;top:42%;width:12px;height:12px;background:#fbf7ff;border-left:2px solid #c2aed7;border-bottom:2px solid #c2aed7;transform:rotate(45deg)}
+.adventure-encouragement p{margin:0;font-size:clamp(13px,1vw,16px);line-height:1.35;font-weight:700;color:#625572}
+@media(max-width:700px){.adventure-encouragement{display:flex;gap:4px;padding:4px 0}.adventure-encouragement img{float:none;width:54px}.adventure-encouragement-bubble{padding:7px}.adventure-encouragement p{font-size:11px}}
+main[data-stage="map"] .story-header{flex-wrap:nowrap;min-height:66px;height:66px;gap:8px;padding:8px 12px}
+main[data-stage="map"] .story-header .header-left{flex:1;min-width:0;gap:7px}
+main[data-stage="map"] .story-header .progress-nav{display:none}
+main[data-stage="map"] .story-header .wood-title{min-width:0;font-size:clamp(14px,1.4vw,20px);padding:7px 13px;white-space:nowrap}
+main[data-stage="map"] .story-header .header-user{margin-left:auto;flex:none}
+@media(max-width:700px){main[data-stage="map"] .story-header .header-user>span{display:none}.adventure-encouragement{flex-direction:column-reverse;align-items:center}.adventure-encouragement img{width:68px}.adventure-encouragement-bubble{width:100%;padding:8px}.adventure-encouragement-bubble::before{left:45%;top:auto;bottom:-8px;transform:rotate(-45deg)}.adventure-encouragement p{font-size:12px;line-height:1.25}}
+
+/* Keep the map and the progress panel inside one storybook container. */
+main[data-stage="map"].lite-stage{padding:14px 18px}
+main[data-stage="map"] .story-shell{border-radius:20px}
+main[data-stage="map"] .story-header{height:82px;min-height:82px;padding:10px 20px}
+main[data-stage="map"] .story-header .wood-title{font-size:clamp(16px,1.6vw,23px);padding:9px 18px}
+main[data-stage="map"] .story-content{padding:10px 12px 12px}
+main[data-stage="map"] .adventure-world-page{border:2px solid #d7c19b;border-radius:16px;background:repeating-linear-gradient(0deg,#fffdf111 0 5px,#c9ad7820 6px 7px),linear-gradient(135deg,#faf2de,#eadbb9);box-shadow:inset 0 0 0 3px #fff9e666}
+.adventure-map-frame{background:transparent;padding:6px}
+.adventure-progress{border-left:0;background:transparent;box-shadow:none}
+.adventure-birds{position:absolute;inset:0;z-index:2;width:100%;height:100%;pointer-events:none;overflow:hidden;fill:none;stroke:#554c41;stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}
+.adventure-bird-flight{transform-box:view-box;animation:adventure-bird-cross 20s linear infinite}
+.adventure-bird-flight.flight-two{animation-duration:25s;animation-delay:-11s;opacity:.7}
+.adventure-bird-wings{transform-box:fill-box;transform-origin:center;animation:adventure-bird-flap .65s ease-in-out infinite alternate}
+@keyframes adventure-bird-cross{from{transform:translateX(0)}to{transform:translateX(115%)}}
+@keyframes adventure-bird-flap{from{transform:scaleY(.6)}to{transform:scaleY(1.2)}}
+@media(max-width:700px){main[data-stage="map"].lite-stage{padding:6px}main[data-stage="map"] .story-shell{border-radius:14px}main[data-stage="map"] .story-header{height:65px;min-height:65px;padding:6px 10px}main[data-stage="map"] .story-content{padding:5px}.adventure-map-frame{padding:4px}}
+@media(prefers-reduced-motion:reduce){.adventure-bird-flight,.adventure-bird-wings{animation:none}}
+.adventure-map-frame{justify-content:flex-end;padding-right:3px}
+.adventure-progress{flex-basis:clamp(270px,25vw,380px);padding-left:12px;padding-right:18px}
+.adventure-encouragement img{width:clamp(90px,8vw,135px)}
+.adventure-encouragement-bubble{min-width:0;padding:14px 16px}
+.adventure-encouragement p{font-size:clamp(14px,1.05vw,17px)}
+@media(max-width:700px){.adventure-progress{flex-basis:165px;padding:8px}.adventure-encouragement img{width:68px}.adventure-encouragement-bubble{padding:8px}.adventure-encouragement p{font-size:12px}}
+.adventure-bird-sprite,.adventure-fish-sprite{position:absolute;z-index:2;pointer-events:none;display:block}
+.adventure-bird-sprite{left:-17%;top:10%;width:15%;animation:adventure-bird-fly 19s linear infinite}
+.adventure-bird-sprite svg{width:100%;display:block;fill:#5a4b3a;stroke:#ffefc4;stroke-width:1.2;stroke-linejoin:round;animation:adventure-bird-bob 1.2s ease-in-out infinite alternate}
+.bird-wing-left,.bird-wing-right{transform-box:fill-box;animation:adventure-wing-flap .55s ease-in-out infinite alternate}.bird-wing-left{transform-origin:right bottom}.bird-wing-right{transform-origin:left bottom}
+@keyframes adventure-wing-flap{from{transform:scaleY(.5) rotate(4deg)}to{transform:scaleY(1.18) rotate(-3deg)}}
+@keyframes adventure-bird-fly{0%{left:-17%}100%{left:105%}}
+.bird-flock-one{width:12%;top:9%;animation-duration:22s;animation-delay:-7s}
+.bird-flock-two{width:8%;top:21%;opacity:.7;animation-duration:31s;animation-delay:-16s}
+.bird-flock-three{width:6%;top:5%;opacity:.6;animation-duration:37s;animation-delay:-30s}
+@keyframes adventure-bird-bob{from{transform:translateY(-3px) rotate(-3deg) scaleY(.94)}to{transform:translateY(4px) rotate(2deg) scaleY(1.05)}}
+.adventure-fish-sprite{left:22%;top:43%;width:8%;animation:adventure-fish-swim 6s ease-in-out infinite alternate;opacity:.9}
+.adventure-fish-sprite img{display:block;width:100%}
+@keyframes adventure-fish-swim{from{transform:translate(-20%,-8%) rotate(-4deg)}to{transform:translate(65%,12%) rotate(5deg)}}
+.fish-school-one{left:21%;top:42%;animation-duration:7s}
+.fish-school-two{left:31%;top:48%;width:5%;opacity:.72;animation-duration:10s;animation-delay:-4s}
+.fish-school-three{left:17%;top:51%;width:4%;opacity:.6;animation-duration:13s;animation-delay:-8s}
+@keyframes adventure-wildlife-appear{0%,15%,100%{opacity:0}26%,72%{opacity:.8}85%{opacity:0}}
+.bird-flock-two{animation:adventure-bird-fly 31s linear -16s infinite,adventure-wildlife-appear 23s ease-in-out -4s infinite}
+.bird-flock-three{animation:adventure-bird-fly 37s linear -30s infinite,adventure-wildlife-appear 29s ease-in-out -17s infinite}
+.fish-school-two{animation:adventure-fish-swim 10s ease-in-out -4s infinite alternate,adventure-wildlife-appear 21s ease-in-out -6s infinite}
+.fish-school-three{animation:adventure-fish-swim 13s ease-in-out -8s infinite alternate,adventure-wildlife-appear 27s ease-in-out -18s infinite}
+.adventure-ripple{position:absolute;z-index:1;width:3.2%;height:1.5%;border:2px solid #dcffffaa;border-radius:50%;pointer-events:none;animation:adventure-ripple-move 3s ease-out infinite}
+.ripple-one{left:26%;top:50%}.ripple-two{left:34%;top:45%;animation-delay:1s}.ripple-three{left:14%;top:33%;animation-delay:2s}
+@keyframes adventure-ripple-move{0%{opacity:.85;transform:scale(.3)}100%{opacity:0;transform:scale(1.8)}}
+@media(prefers-reduced-motion:reduce){.adventure-bird-sprite,.adventure-bird-sprite svg,.bird-wing-left,.bird-wing-right,.adventure-fish-sprite,.adventure-ripple{animation:none}}
+.adventure-star-flights{position:fixed;inset:0;z-index:1100;pointer-events:none;overflow:hidden}
+.adventure-flying-star{position:absolute;color:#ffd14d;font-size:36px;line-height:1;text-shadow:0 0 5px white,0 0 15px #ffb92a;animation:adventure-star-to-bar 1.2s cubic-bezier(.3,.05,.55,1) var(--flight-delay) both}
+.adventure-flying-star i{position:absolute;font-style:normal;left:-7px;top:0;font-size:18px;color:#fff4b6;animation:adventure-star-dust 1s ease-out var(--flight-delay) both}
+@keyframes adventure-star-to-bar{0%{opacity:1;transform:translate(-50%,-50%) scale(1.2) rotate(0)}70%{opacity:1}100%{opacity:0;transform:translate(calc(var(--flight-x) - 50%),calc(var(--flight-y) - 50%)) scale(.25) rotate(140deg)}}
+@keyframes adventure-star-dust{0%{opacity:0;transform:scale(.3)}45%{opacity:1;transform:scale(1.7)}100%{opacity:0;transform:translate(-22px,12px) scale(.3)}}
+@media(prefers-reduced-motion:reduce){.adventure-star-flights{display:none}}
+.adventure-progress.is-sparkling .adventure-progress-track{animation:adventure-bar-bounce .7s ease both}
+.adventure-progress.is-sparkling .adventure-progress-fill::after{content:'';position:absolute;inset:0;border-radius:inherit;background:linear-gradient(100deg,transparent 10%,#fffce5dd 48%,transparent 80%);animation:adventure-bar-shine 1.1s ease-out both}
+@keyframes adventure-bar-bounce{0%,100%{transform:translateX(0);box-shadow:inset 0 2px 3px #7b623722}25%{transform:translateX(-3px) scale(1.025);box-shadow:0 0 12px #ffd45cdd}50%{transform:translateX(3px)}75%{transform:translateX(-1px)}}
+@keyframes adventure-bar-shine{from{opacity:0;transform:translateX(-80%)}30%{opacity:1}to{opacity:0;transform:translateX(80%)}}
+@media(prefers-reduced-motion:reduce){.adventure-progress.is-sparkling .adventure-progress-track,.adventure-progress.is-sparkling .adventure-progress-fill::after{animation:none}}
+.adventure-progress.no-entry-animation .adventure-progress-fill{transition:none}
+.adventure-sign .adventure-draft-badge{display:block;margin-top:3px;font-size:.72em;color:#765080}
+.adventure-sign .adventure-published-badge{color:#4d6442}
+
+.adventure-works{
+  position:fixed;inset:0;margin:auto;width:min(1170px,calc(100% - 24px));max-width:none;
+  max-height:calc(100dvh - 24px);padding:0;overflow:auto;color:#594328;
+  background:#fbf5e7;border:2px solid #b99765;border-radius:18px;
+  box-shadow:0 16px 55px #28190f5c;
+}
+.adventure-works::backdrop{background:#2e211ab3}
+.adventure-works-header{
+  position:sticky;top:0;z-index:3;display:flex;align-items:center;justify-content:space-between;
+  padding:12px clamp(12px,3vw,30px);gap:12px;background:#f3e5c8;border-bottom:1px solid #ceb58d;
+}
+.adventure-works-header p{font-weight:700;color:#735c3d}
+.adventure-works-header h2{margin:0;font-size:clamp(22px,3vw,31px);line-height:1.2}
+.adventure-works-header button{display:grid;place-items:center;min-width:44px;min-height:44px;padding:7px}
+.adventure-works-body{padding:clamp(12px,3vw,30px)}
+.adventure-works-actions{display:flex;align-items:end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.adventure-works-actions label{display:grid;gap:4px;min-width:0;max-width:100%;font-weight:700}
+.adventure-works-actions select{width:min(100%,32rem);border:1px solid #cdb084;border-radius:8px;background:#fffaf0;padding:8px;color:inherit}
+.adventure-write-again{margin-top:14px;border:1px solid #dfcbae;border-radius:10px;padding:8px 12px 12px}
+.adventure-write-again legend{padding-inline:6px;font-weight:700}
+.adventure-write-again>div{display:flex;gap:8px;flex-wrap:wrap}
+.adventure-work h3{margin:16px 0;font-size:clamp(22px,3vw,30px);overflow-wrap:anywhere}
+.adventure-story-review{display:grid;grid-template-columns:minmax(0,1fr);align-items:start;gap:14px}
+.adventure-story-review h4{margin:0 0 8px;font-size:17px;font-weight:800}
+.adventure-work-canvas{overflow:auto;border:1px solid #cfb488;border-radius:10px}
+.adventure-work-canvas .canvas-surface:not(.mini-canvas){min-width:600px;height:clamp(425px,calc(100dvh - 360px),600px)}
+.adventure-work-canvas .read-only-canvas :is(.canvas-node,.connection-label,.edge-group){cursor:default}
+.adventure-work-paper{padding:16px;border-radius:10px;border:1px solid #dfcbae;background:#fffaf1}
+.adventure-work-text{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65}
+.adventure-work-script{padding-block:8px}
+.adventure-work-script summary{cursor:pointer;font-weight:700;margin-bottom:8px}
+@media(min-width:1024px){
+  .adventure-story-review{grid-template-columns:minmax(0,1.85fr) minmax(0,1fr)}
+}
+.adventure-last-written{position:absolute;left:50%;top:-6%;transform:translateX(-50%);padding:5px 18px;border:2px solid #bb9962;border-radius:20px;background:#fff4ce;color:#684475;white-space:nowrap;font-weight:800;font-size:clamp(12px,1.6vw,22px);box-shadow:0 3px 6px #503a3830}
+.editor-box textarea[hidden]{display:none}
+.inline-writing-preview{min-height:220px;padding:16px;white-space:pre-wrap;overflow-wrap:anywhere;color:#3e475c;background:#fffefb;line-height:1.7;font-size:17px}
+.inline-writing-original{cursor:text}.inline-writing-hint{display:inline-block;position:relative;max-width:min(100%,430px);vertical-align:middle;white-space:normal;margin:5px 6px;padding:8px 28px 8px 10px;border:2px solid;border-radius:8px;line-height:1.35}
+.inline-writing-hint.hint-add{background:#dff4e5dd;border-color:#70b684}.inline-writing-hint.hint-delete{background:#f9e1dfdd;border-color:#d2827c}.inline-writing-hint.hint-revise{background:#e0eef9dd;border-color:#78a8d0}
+.inline-hint-question{display:block;border:0;background:none;padding:0;color:#40505c;text-align:left;font-size:14px;font-weight:700;cursor:pointer}.inline-hint-close{position:absolute;right:5px;top:3px;border:0;background:none;color:#596570;font-size:20px;line-height:1;cursor:pointer}
+.inline-hint-actions{display:flex;gap:5px;align-items:flex-end;margin-top:7px}.inline-hint-actions textarea{width:min(260px,100%);min-height:48px;padding:7px;border:1px solid #b3c7bc;border-radius:6px;background:#ffffffd9;color:#35465a;font-size:14px;resize:vertical}.inline-hint-confirm{border:0;border-radius:6px;background:#678d68;color:#fff;font-size:18px;padding:3px 9px;cursor:pointer}.hint-delete .inline-hint-confirm{background:#b96560}
+.inline-writing-edit{display:block;margin-top:14px;border:0;background:none;color:#7652aa;font-size:13px;text-decoration:underline;cursor:pointer}.inline-writing-empty{cursor:text;color:#8e98a8}
+.inline-writing-hint.hint-language{background:#ffead2d9;border-color:#d99b54}.hint-language .inline-hint-confirm{background:#a76929}
+.editor-box .inline-hint-actions textarea{height:84px;min-height:64px;padding:8px;font-size:16px;line-height:1.5}
+.story-advice-shelf{position:relative;min-height:152px;display:flex;align-items:flex-end;margin-bottom:-18px;padding-bottom:12px;isolation:isolate;--advice-bear-size:126px}
+.story-advice-bear-position{position:absolute;z-index:2;bottom:-5px;left:50%;width:var(--advice-bear-size);transform:translateX(-50%);transition:left .4s ease,transform .4s ease}
+.story-advice-shelf.has-advice .story-advice-bear-position{left:100%;transform:translateX(-100%)}
+.story-advice-bear{display:block;position:relative;width:100%;padding:0;border:0;background:none;cursor:pointer;transform-origin:bottom center;transition:transform .22s ease,filter .22s ease}
+.story-advice-bear:not(:disabled):hover,.story-advice-bear:focus-visible{transform:translateY(-4px) scale(1.08);filter:drop-shadow(0 4px 6px #b595663b)}
+.story-advice-bear:focus-visible{outline:3px solid #9a7ab5;outline-offset:3px;border-radius:45%}
+.story-advice-bear:disabled{cursor:default;opacity:1}
+.story-advice-images{position:relative;display:block;width:100%;aspect-ratio:1/1}
+.story-advice-images img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;transition:opacity .2s ease}
+.story-advice-think{opacity:0}.story-advice-bear:not(:disabled):hover .story-advice-rest,.story-advice-bear:focus-visible .story-advice-rest,.is-thinking .story-advice-rest{opacity:0}
+.story-advice-bear:not(:disabled):hover .story-advice-think,.story-advice-bear:focus-visible .story-advice-think,.is-thinking .story-advice-think{opacity:1}
+.story-advice-question{position:absolute;right:0;top:8%;display:grid;place-items:center;width:25px;height:25px;border:1px solid #c8ac71;border-radius:50%;background:#fff4d2;color:#8c6b42;font-size:18px;font-weight:800;box-shadow:0 2px 3px #75513222}
+.story-advice-tooltip{position:absolute;bottom:105%;left:50%;transform:translateX(-50%) translateY(4px);padding:7px 11px;border:1px solid #c4afd9;border-radius:10px;background:#fffaf0;color:#655079;font-size:14px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity .2s,transform .2s}
+.story-advice-bear:not(:disabled):hover .story-advice-tooltip,.story-advice-bear:focus-visible .story-advice-tooltip{opacity:1;transform:translateX(-50%) translateY(0)}
+.has-advice .story-advice-tooltip{left:auto;right:0;transform:translateY(4px)}
+.has-advice .story-advice-bear:not(:disabled):hover .story-advice-tooltip,.has-advice .story-advice-bear:focus-visible .story-advice-tooltip{transform:translateY(0)}
+.story-advice-message{position:relative;width:calc(100% - var(--advice-bear-size) - 14px);padding:14px 16px;border:2px solid #ae96cf;border-radius:18px;background:#eee8f8;color:#596280;font-size:clamp(16px,1.35vw,20px);line-height:1.55;overflow-wrap:anywhere;box-shadow:0 3px 0 #d5c4e733;animation:story-advice-appear .3s ease .15s both}
+.story-advice-message:after{content:'';position:absolute;right:-8px;bottom:25px;width:12px;height:12px;border-top:2px solid #ae96cf;border-right:2px solid #ae96cf;background:#eee8f8;transform:rotate(45deg)}
+.story-advice-status{position:absolute;top:0;left:0;right:0;text-align:center;color:#7b638f;font-size:14px;pointer-events:none}
+.is-thinking .story-advice-images{animation:story-advice-thinking 1.6s ease-in-out infinite}.is-thinking .story-advice-question{animation:story-advice-thinking 1.6s ease-in-out .2s infinite}
+.is-thinking .story-advice-tooltip{display:none}
+@keyframes story-advice-thinking{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-7px) rotate(2deg)}}
+@keyframes story-advice-appear{from{opacity:0;transform:translateX(8px)}to{opacity:1;transform:translateX(0)}}
+@media(max-width:1100px){.story-advice-shelf{--advice-bear-size:100px}.story-advice-message{padding:12px}}
+@media(prefers-reduced-motion:reduce){.story-advice-shelf *{animation:none!important;transition:none!important}}

@@ -1,0 +1,17 @@
+# CWriteLite account recovery via EdUHK Microsoft 365
+
+Account recovery remains off until a mailbox is authorized to send from CWriteLite. The app does not use anyone's mailbox password and does not need permission to read mail.
+
+## Delegated sending from liut@eduhk.hk
+
+The sender is an EdUHK work account. In [Microsoft Entra](https://entra.microsoft.com/), use a single-tenant app registration in the EdUHK directory. Use a Web redirect URI that matches the confidential OAuth client used for initial setup, and configure Microsoft Graph **delegated** `Mail.Send` only, removing unused permissions. Do not grant organization-wide application mail permissions. The initial [authorization code flow](https://learn.microsoft.com/en-us/entra/identity-platform/v2-oauth2-auth-code-flow) must request `https://graph.microsoft.com/Mail.Send offline_access` and be completed by signing in as **liut@eduhk.hk**. If EdUHK restricts application registration or consent, have OCIO approve the scoped grant; signing into Outlook and sending manually does not grant this permission.
+
+Enter the existing tenant, client, client secret and HTTPS origin settings. Set `CWRITE_MAIL_MODE=delegated`, `CWRITE_MAIL_REFRESH_TOKEN` to the initial refresh token obtained through the app, and `CWRITE_MAIL_TOKEN_KEY` to an independently generated 32-byte key in hex. Enter secrets directly into the deployment's secret settings. Keep them out of chat, Git and logs. The app sends through the authorized mailbox and encrypts the replacement refresh token in the database when Microsoft rotates it. If authorization is revoked, reauthorize that mailbox and replace the initial token. Apply both the student account recovery and mail grant migrations before enabling. Confirm the sender, delivery and link origin with a designated test inbox before opening recovery to students.
+
+## Functional mailbox alternative
+
+Ask EdUHK OCIO to confirm that `cwrite@eduhk.hk` supports automated transactional mail to the intended external recipients, and to provision a single-tenant Entra application with the Exchange Online **Application Mail.Send** role scoped to just that mailbox using [Exchange Online application RBAC](https://learn.microsoft.com/en-us/exchange/permissions-exo/application-rbac). Ask OCIO to verify that only the functional mailbox is authorized. Do not also give the application an unscoped tenant-wide Graph `Mail.Send` grant: Entra and Exchange grants are additive. If OCIO offers an approved mail relay instead, confirm its requirements first; the current adapter expects Microsoft Graph.
+
+After authorization, enter the tenant ID, client ID and a send-only client secret into Vercel as `CWRITE_MAIL_TENANT_ID`, `CWRITE_MAIL_CLIENT_ID` and `CWRITE_MAIL_CLIENT_SECRET`. Keep the secret out of chat, Git and logs. Set `CWRITE_ACCOUNT_ORIGIN` to the exact HTTPS origin of the environment that should open the links. Before setting `CWRITE_ACCOUNT_RECOVERY=true`, apply the recovery migration in the intended database and test delivery using a mailbox designated for testing.
+
+The student must sign in, re-enter their current password and verify the recovery address before using Forgot password. Previously saved addresses are suggestions only. A verified address shared by siblings does not confuse their accounts: password reset also requires the correct username. Students who are already locked out without a verified address need administrator assistance after an identity check. Existing work and account IDs stay in CWriteLite.

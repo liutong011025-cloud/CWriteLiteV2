@@ -1,0 +1,3 @@
+.pixel-audio-toggle{position:absolute;z-index:10;top:clamp(164px,21vh,195px);right:clamp(14px,2vw,32px);display:flex;align-items:center;gap:7px;border:2px solid #967041;background:#fff9e7ee;color:#5c4529;box-shadow:0 3px 0 #6f4d3188;padding:7px 10px;font:800 13px Nunito,Arial,sans-serif;cursor:pointer}
+.pixel-audio-toggle span:first-child{font:800 20px/1 Georgia,serif;color:#916c3c}.pixel-audio-toggle:focus-visible{outline:3px solid #7455be;outline-offset:3px}
+@media(max-width:700px){.pixel-audio-toggle{top:112px;right:12px;padding:5px 7px;font-size:11px}.pixel-audio-toggle span:first-child{font-size:16px}}
