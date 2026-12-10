@@ -1,0 +1,27 @@
+services:
+  cwrite-theater-worker:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: cwrite-theater-worker
+    restart: unless-stopped
+    ports:
+      - "8787:8787"
+    env_file:
+      - .env
+    environment:
+      THEATER_HOST: "0.0.0.0"
+      THEATER_PORT: "8787"
+      TTS_PROVIDER: "${TTS_PROVIDER:-mimo}"
+      MAX_CONCURRENT_RENDERS: "${MAX_CONCURRENT_RENDERS:-1}"
+    volumes:
+      - ./data:/app/data
+      - ./cache:/app/cache
+      - ./jobs:/app/jobs
+      - ./previews:/app/previews
+    shm_size: "1gb"
+    deploy:
+      resources:
+        limits:
+          cpus: "4.0"
+          memory: 4G

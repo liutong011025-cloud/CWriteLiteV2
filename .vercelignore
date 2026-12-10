@@ -1,0 +1,2 @@
+# Exclude standalone Python/Playwright Story Theater worker from Vercel Next.js bundles
+theater-worker/

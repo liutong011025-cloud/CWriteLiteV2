@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>CWriteLite Story Theater</title>
+  <link rel="stylesheet" href="base.css" />
+  <link rel="stylesheet" href="../styles/styles.css" />
+</head>
+<body>
+  <div id="viewport">
+    <div id="stage" class="style-watercolor_storybook">
+      <div id="camera-rig">
+        <div id="bg-layer">
+          <div id="bg-slide-a" class="bg-slide bg-slot-a"></div>
+          <canvas id="proc-bg-canvas" class="proc-bg-canvas bg-slot-a" width="1920" height="1080"></canvas>
+          <div id="bg-slide-b" class="bg-slide bg-slot-b"></div>
+          <canvas id="proc-bg-canvas-b" class="proc-bg-canvas bg-slot-b" width="1920" height="1080"></canvas>
+        </div>
+        <canvas id="fx-bg-canvas" width="1920" height="1080"></canvas>
+        <div id="props-layer"></div>
+        <div id="actors-layer"></div>
+      </div>
+
+      <!-- Specialized shot-grammar layers (split_diptych, comic_panel_grid, prop_insert_closeup, poetic_intertitle) -->
+      <div id="shot-special-layer"></div>
+
+      <canvas id="fx-fg-canvas" width="1920" height="1080"></canvas>
+      <div id="stage-frame" class="stage-frame"></div>
+      <div id="scene-badge" class="scene-badge"></div>
+      <div id="kinetic-callout-layer"></div>
+      <div id="bubble-layer"></div>
+      <div id="subtitle-layer" class="subtitle-layer">
+        <div id="subtitle-pill" class="subtitle-pill"></div>
+      </div>
+
+      <div id="intertitle-layer" class="intertitle-layer">
+        <div id="intertitle-kicker" class="intertitle-kicker"></div>
+        <div id="intertitle-text" class="intertitle-text"></div>
+      </div>
+
+      <div id="title-card" class="overlay-card">
+        <div class="title-card-inner">
+          <div id="title-kicker" class="title-kicker">CWRITELITE STORY THEATER</div>
+          <h1 id="title-main" class="title-main"></h1>
+          <div id="title-author" class="title-author"></div>
+          <div id="title-style-pill" class="title-style-pill"></div>
+        </div>
+      </div>
+
+      <div id="credits-card" class="overlay-card">
+        <div class="credits-inner">
+          <div class="credits-kicker">THE END</div>
+          <h2 id="credits-title" class="credits-title"></h2>
+          <div id="credits-by" class="credits-by"></div>
+          <div id="credits-cast" class="credits-cast"></div>
+          <div class="credits-logos">
+            <img src="../assets/cwritelite/cwrite-lite-logo.webp" alt="CWriteLite" class="logo-cwrite" />
+            <img src="../assets/cwritelite/EdUHK_Signature_RGBWhite@4x-1-1024x336.webp" alt="EdUHK" class="logo-partner" />
+            <img src="../assets/cwritelite/MIT_Logo2-1024x290.webp" alt="MIT" class="logo-partner" />
+          </div>
+        </div>
+      </div>
+
+      <canvas id="transition-canvas" width="1920" height="1080"></canvas>
+    </div>
+  </div>
+
+  <script src="procedural_scenes.js"></script>
+  <script src="fx.js"></script>
+  <script src="props.js"></script>
+  <script src="theater.js"></script>
+</body>
+</html>
