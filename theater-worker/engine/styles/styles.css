@@ -1,0 +1,751 @@
+/* ==========================================================================
+   CWriteLite Theater — 10 Museum-Grade Style Presets
+   Purely data-driven via <div id="stage" class="style-<id>">
+   ========================================================================== */
+
+/* ---------- 1. watercolor_storybook (Watercolor Storybook) ---------- */
+.style-watercolor_storybook .bg-slide {
+  filter: saturate(1.10) brightness(1.03) sepia(0.08) contrast(0.99);
+}
+.style-watercolor_storybook .stage-frame {
+  box-shadow:
+    inset 0 0 0 18px rgba(252, 245, 229, 0.88),
+    inset 0 0 0 22px rgba(180, 130, 74, 0.45),
+    inset 0 0 110px rgba(96, 60, 26, 0.38);
+  background:
+    radial-gradient(ellipse at 50% 45%, transparent 56%, rgba(254, 243, 199, 0.20) 100%),
+    repeating-linear-gradient(45deg, rgba(160, 120, 70, 0.025) 0 2px, transparent 2px 7px);
+}
+.style-watercolor_storybook .scene-badge {
+  background: linear-gradient(135deg, #fffbeb 0%, #fef3c7 100%);
+  color: #78350f;
+  border: 2.5px solid #d97706;
+  border-radius: 26px 14px 24px 16px;
+  box-shadow: 0 6px 18px rgba(120, 53, 15, 0.22);
+  font-weight: 800;
+}
+.style-watercolor_storybook .speech-bubble {
+  background: linear-gradient(180deg, #fffdf7 0%, #fef6e4 100%);
+  color: #3b2314;
+  border: 3.5px solid #8c5a32;
+  border-radius: 34px 28px 36px 26px;
+  box-shadow: 5px 7px 0 rgba(140, 90, 50, 0.26), 0 14px 28px rgba(59, 35, 20, 0.20);
+}
+.style-watercolor_storybook .speech-bubble.thought {
+  background: linear-gradient(180deg, #fffdf9 0%, #fdf2dc 100%);
+  border-style: dashed;
+  border-color: #b45309;
+}
+.style-watercolor_storybook .bubble-speaker {
+  color: #b45309;
+  border-bottom: 2px dotted rgba(180, 83, 9, 0.35);
+}
+.style-watercolor_storybook .bubble-tail {
+  background: #fef6e4;
+  border-color: #8c5a32;
+}
+.style-watercolor_storybook .subtitle-pill {
+  background: linear-gradient(180deg, rgba(255, 250, 238, 0.94), rgba(250, 238, 212, 0.94));
+  color: #3b2314;
+  border: 2.5px solid rgba(180, 120, 55, 0.65);
+  border-radius: 22px;
+  box-shadow: 0 10px 26px rgba(59, 35, 20, 0.28);
+  text-shadow: none;
+}
+.style-watercolor_storybook .title-card-inner {
+  background: rgba(255, 251, 240, 0.90);
+  color: #3b2314;
+  border: 4px solid #d97706;
+  border-radius: 38px;
+  box-shadow: 0 24px 60px rgba(59, 35, 20, 0.35);
+}
+.style-watercolor_storybook .title-kicker { color: #b45309; }
+.style-watercolor_storybook .title-author { color: #78350f; }
+
+
+/* ---------- 2. nostalgic_cinema (Nostalgic 16mm Cinema) ---------- */
+.style-nostalgic_cinema .bg-slide {
+  filter: contrast(1.08) saturate(0.84) sepia(0.18) brightness(0.95);
+}
+.style-nostalgic_cinema .stage-frame {
+  box-shadow: inset 0 0 140px rgba(15, 10, 6, 0.56);
+}
+.style-nostalgic_cinema .stage-frame::before,
+.style-nostalgic_cinema .stage-frame::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 82px;
+  background: #090807;
+  z-index: 2;
+}
+.style-nostalgic_cinema .stage-frame::before {
+  top: 0;
+  border-bottom: 1.5px solid rgba(231, 169, 94, 0.35);
+}
+.style-nostalgic_cinema .stage-frame::after {
+  bottom: 0;
+  border-top: 1.5px solid rgba(231, 169, 94, 0.35);
+}
+.style-nostalgic_cinema .scene-badge {
+  top: 22px;
+  left: 44px;
+  background: transparent;
+  color: rgba(253, 230, 138, 0.88);
+  border: 1px solid rgba(253, 230, 138, 0.42);
+  border-radius: 4px;
+  letter-spacing: 0.16em;
+  font-size: 19px;
+  text-transform: uppercase;
+  padding: 6px 16px;
+}
+.style-nostalgic_cinema .speech-bubble {
+  background: rgba(24, 20, 17, 0.86);
+  color: #fef3c7;
+  border: 1.5px solid rgba(231, 169, 94, 0.65);
+  border-radius: 12px;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.48);
+  backdrop-filter: blur(8px);
+}
+.style-nostalgic_cinema .speech-bubble.thought {
+  background: rgba(34, 28, 24, 0.82);
+  border-style: dotted;
+  font-style: italic;
+}
+.style-nostalgic_cinema .bubble-speaker {
+  color: #f59e0b;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 19px;
+}
+.style-nostalgic_cinema .bubble-tail {
+  background: rgba(24, 20, 17, 0.90);
+  border-color: rgba(231, 169, 94, 0.65);
+}
+.style-nostalgic_cinema .subtitle-layer {
+  bottom: 12px;
+}
+.style-nostalgic_cinema .subtitle-pill {
+  background: transparent;
+  border: none;
+  box-shadow: none;
+  color: #fef3c7;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.95);
+  padding: 6px 28px;
+}
+.style-nostalgic_cinema .title-card-inner {
+  background: rgba(14, 12, 10, 0.82);
+  color: #fef3c7;
+  border-top: 2px solid rgba(231, 169, 94, 0.72);
+  border-bottom: 2px solid rgba(231, 169, 94, 0.72);
+  border-radius: 4px;
+  padding: 46px 84px;
+}
+.style-nostalgic_cinema .title-kicker { color: #e7a95e; letter-spacing: 0.24em; }
+.style-nostalgic_cinema .title-author { color: #d6d3d1; }
+
+
+/* ---------- 3. scifi_holo (Sci-Fi Hologram HUD) ---------- */
+.style-scifi_holo .bg-slide {
+  filter: contrast(1.14) saturate(1.18) hue-rotate(-8deg) brightness(0.88);
+}
+.style-scifi_holo .stage-frame {
+  box-shadow:
+    inset 0 0 0 2px rgba(34, 211, 238, 0.45),
+    inset 0 0 90px rgba(8, 47, 73, 0.58);
+  background:
+    linear-gradient(90deg, rgba(34, 211, 238, 0.75) 0 42px, transparent 42px) 28px 28px / 100% 3px no-repeat,
+    linear-gradient(180deg, rgba(34, 211, 238, 0.75) 0 42px, transparent 42px) 28px 28px / 3px 100% no-repeat,
+    linear-gradient(270deg, rgba(34, 211, 238, 0.75) 0 42px, transparent 42px) calc(100% - 28px) 28px / 100% 3px no-repeat,
+    linear-gradient(180deg, rgba(34, 211, 238, 0.75) 0 42px, transparent 42px) calc(100% - 28px) 28px / 3px 100% no-repeat,
+    linear-gradient(90deg, rgba(56, 189, 248, 0.75) 0 42px, transparent 42px) 28px calc(100% - 28px) / 100% 3px no-repeat,
+    linear-gradient(0deg, rgba(56, 189, 248, 0.75) 0 42px, transparent 42px) 28px calc(100% - 28px) / 3px 100% no-repeat,
+    linear-gradient(270deg, rgba(56, 189, 248, 0.75) 0 42px, transparent 42px) calc(100% - 28px) calc(100% - 28px) / 100% 3px no-repeat,
+    linear-gradient(0deg, rgba(56, 189, 248, 0.75) 0 42px, transparent 42px) calc(100% - 28px) calc(100% - 28px) / 3px 100% no-repeat;
+}
+.style-scifi_holo .scene-badge {
+  top: 40px;
+  left: 52px;
+  background: rgba(6, 24, 46, 0.82);
+  color: #67e8f9;
+  border: 1.5px solid #22d3ee;
+  border-radius: 4px;
+  box-shadow: 0 0 18px rgba(34, 211, 238, 0.35);
+  font-family: "SF Mono", "Menlo", "Nunito", monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  font-size: 19px;
+}
+.style-scifi_holo .speech-bubble {
+  background: linear-gradient(135deg, rgba(6, 23, 46, 0.88), rgba(14, 38, 72, 0.84));
+  color: #ecfeff;
+  border: 2px solid #22d3ee;
+  border-radius: 6px 22px 6px 22px;
+  box-shadow: 0 0 28px rgba(34, 211, 238, 0.34), inset 0 0 18px rgba(34, 211, 238, 0.14);
+  backdrop-filter: blur(10px);
+}
+.style-scifi_holo .speech-bubble.thought {
+  border-color: #a78bfa;
+  box-shadow: 0 0 26px rgba(167, 139, 250, 0.36), inset 0 0 18px rgba(167, 139, 250, 0.16);
+}
+.style-scifi_holo .bubble-speaker {
+  color: #22d3ee;
+  font-family: "SF Mono", "Menlo", "Nunito", monospace;
+  font-size: 19px;
+  letter-spacing: 0.10em;
+  text-transform: uppercase;
+}
+.style-scifi_holo .bubble-speaker::before {
+  content: "▸ ";
+  color: #38bdf8;
+}
+.style-scifi_holo .bubble-tail {
+  background: rgba(8, 28, 54, 0.92);
+  border-color: #22d3ee;
+}
+.style-scifi_holo .subtitle-pill {
+  background: rgba(5, 18, 38, 0.86);
+  color: #e0f2fe;
+  border: 1.5px solid rgba(34, 211, 238, 0.72);
+  border-left: 6px solid #22d3ee;
+  border-right: 6px solid #22d3ee;
+  border-radius: 6px;
+  box-shadow: 0 0 24px rgba(34, 211, 238, 0.28);
+}
+.style-scifi_holo .title-card-inner {
+  background: rgba(6, 20, 42, 0.88);
+  color: #ecfeff;
+  border: 2px solid #22d3ee;
+  border-radius: 8px 30px 8px 30px;
+  box-shadow: 0 0 50px rgba(34, 211, 238, 0.38);
+}
+.style-scifi_holo .title-kicker { color: #22d3ee; font-family: "SF Mono", monospace; letter-spacing: 0.2em; }
+.style-scifi_holo .title-author { color: #bae6fd; }
+
+
+/* ---------- 4. comic_pop (Comic Pop Panel) ---------- */
+.style-comic_pop .bg-slide {
+  filter: saturate(1.26) contrast(1.12) brightness(1.04);
+}
+.style-comic_pop .stage-frame {
+  box-shadow:
+    inset 0 0 0 14px #fffef9,
+    inset 0 0 0 22px #111827;
+  background:
+    radial-gradient(circle, rgba(239, 68, 68, 0.34) 2.2px, transparent 2.5px) 22px 22px / 14px 14px no-repeat,
+    radial-gradient(circle at 0% 0%, rgba(253, 224, 71, 0.22), transparent 26%),
+    radial-gradient(circle at 100% 100%, rgba(59, 130, 246, 0.22), transparent 28%);
+}
+.style-comic_pop .scene-badge {
+  top: 34px;
+  left: 38px;
+  background: #fde047;
+  color: #111827;
+  border: 4px solid #111827;
+  border-radius: 6px;
+  box-shadow: 6px 6px 0 #111827;
+  transform: rotate(-1.8deg);
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.style-comic_pop .speech-bubble {
+  background: #ffffff;
+  color: #111827;
+  border: 4.5px solid #111827;
+  border-radius: 30px;
+  box-shadow: 8px 8px 0 #111827;
+  transform-origin: center bottom;
+}
+.style-comic_pop .speech-bubble.thought {
+  background: #fef9c3;
+  border-style: dashed;
+}
+.style-comic_pop .bubble-speaker {
+  display: inline-block;
+  background: #ef4444;
+  color: #ffffff;
+  padding: 2px 12px;
+  border: 2.5px solid #111827;
+  border-radius: 6px;
+  margin-bottom: 8px;
+  font-size: 19px;
+  font-weight: 900;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  box-shadow: 3px 3px 0 #111827;
+}
+.style-comic_pop .bubble-tail {
+  background: #ffffff;
+  border-width: 4.5px;
+  border-color: #111827;
+}
+.style-comic_pop .subtitle-pill {
+  background: #fde047;
+  color: #111827;
+  border: 4px solid #111827;
+  border-radius: 10px;
+  box-shadow: 7px 7px 0 #111827;
+  font-weight: 800;
+  text-shadow: none;
+}
+.style-comic_pop .title-card-inner {
+  background: #ffffff;
+  color: #111827;
+  border: 6px solid #111827;
+  border-radius: 14px;
+  box-shadow: 14px 14px 0 #ef4444, 18px 18px 0 #111827;
+  transform: rotate(-1deg);
+}
+.style-comic_pop .title-kicker {
+  display: inline-block;
+  background: #fde047;
+  color: #111827;
+  border: 3px solid #111827;
+  padding: 4px 16px;
+  box-shadow: 4px 4px 0 #111827;
+}
+.style-comic_pop .title-author { color: #1f2937; }
+
+
+/* ---------- 5. ink_poetic (Ink Wash Poetic Essay) ---------- */
+.style-ink_poetic .bg-slide {
+  filter: saturate(0.76) contrast(1.04) brightness(1.03) sepia(0.11);
+}
+.style-ink_poetic .stage-frame {
+  box-shadow:
+    inset 0 0 0 24px rgba(246, 241, 231, 0.72),
+    inset 0 0 120px rgba(30, 41, 59, 0.34);
+  background:
+    radial-gradient(ellipse at 50% 50%, transparent 58%, rgba(245, 240, 228, 0.34) 100%);
+}
+.style-ink_poetic .stage-frame::after {
+  content: "INK";
+  position: absolute;
+  top: 42px;
+  right: 48px;
+  width: 58px;
+  height: 58px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(185, 28, 28, 0.90);
+  color: #faf5eb;
+  border: 2.5px solid #fef2f2;
+  border-radius: 6px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-indent: 0.14em;
+  box-shadow: 0 4px 14px rgba(127, 29, 29, 0.32);
+}
+.style-ink_poetic .scene-badge {
+  top: 44px;
+  left: 52px;
+  background: rgba(248, 245, 238, 0.88);
+  color: #1e293b;
+  border: none;
+  border-left: 5px solid #b91c1c;
+  border-radius: 2px;
+  box-shadow: 0 6px 20px rgba(15, 23, 42, 0.14);
+  letter-spacing: 0.12em;
+}
+.style-ink_poetic .speech-bubble {
+  background: rgba(250, 247, 240, 0.92);
+  color: #1e293b;
+  border: 1.5px solid rgba(71, 85, 105, 0.35);
+  border-left: 5px solid #334155;
+  border-radius: 8px 18px 18px 8px;
+  box-shadow: 0 12px 30px rgba(15, 23, 42, 0.18);
+}
+.style-ink_poetic .speech-bubble.thought {
+  background: rgba(244, 241, 234, 0.88);
+  border-left-color: #94a3b8;
+  font-style: italic;
+}
+.style-ink_poetic .bubble-speaker {
+  color: #b91c1c;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+}
+.style-ink_poetic .bubble-tail {
+  background: rgba(250, 247, 240, 0.92);
+  border-color: rgba(71, 85, 105, 0.40);
+}
+.style-ink_poetic .subtitle-pill {
+  background: linear-gradient(90deg, transparent, rgba(15, 23, 36, 0.88) 12%, rgba(15, 23, 36, 0.88) 88%, transparent);
+  color: #faf7f0;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 14px 64px;
+  letter-spacing: 0.04em;
+  font-weight: 700;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.72);
+}
+.style-ink_poetic .title-card-inner {
+  background: rgba(250, 247, 240, 0.90);
+  color: #1e293b;
+  border: 1.5px solid rgba(51, 65, 85, 0.45);
+  border-left: 8px solid #b91c1c;
+  border-radius: 4px;
+}
+.style-ink_poetic .title-kicker { color: #b91c1c; letter-spacing: 0.22em; }
+.style-ink_poetic .title-author { color: #475569; }
+
+
+/* ---------- 6. campus_bright (Bright Campus Sketchbook) ---------- */
+.style-campus_bright .bg-slide {
+  filter: brightness(1.06) saturate(1.12) contrast(1.02);
+}
+.style-campus_bright .stage-frame {
+  box-shadow:
+    inset 0 0 0 14px rgba(255, 255, 255, 0.88),
+    inset 0 0 0 17px rgba(56, 189, 248, 0.55);
+  background:
+    linear-gradient(128deg, rgba(254, 249, 195, 0.24) 0%, transparent 38%),
+    linear-gradient(-45deg, transparent 44%, rgba(251, 191, 36, 0.75) 44% 56%, transparent 56%) 18px 18px / 90px 90px no-repeat,
+    linear-gradient(45deg, transparent 44%, rgba(96, 165, 250, 0.75) 44% 56%, transparent 56%) calc(100% - 18px) 18px / 90px 90px no-repeat;
+}
+.style-campus_bright .scene-badge {
+  top: 34px;
+  left: 112px;
+  background: #ffffff;
+  color: #0369a1;
+  border: 3px solid #38bdf8;
+  border-radius: 999px;
+  box-shadow: 0 6px 18px rgba(14, 165, 233, 0.22);
+  font-weight: 800;
+}
+.style-campus_bright .speech-bubble {
+  background: #ffffff;
+  color: #1e293b;
+  border: 3.5px solid #38bdf8;
+  border-radius: 28px;
+  box-shadow: 0 12px 26px rgba(14, 165, 233, 0.22), 0 0 0 5px rgba(255, 255, 255, 0.65);
+}
+.style-campus_bright .speech-bubble.thought {
+  background: #f0f9ff;
+  border-color: #fb923c;
+  border-style: dashed;
+}
+.style-campus_bright .bubble-speaker {
+  display: inline-block;
+  background: #e0f2fe;
+  color: #0369a1;
+  padding: 2px 12px;
+  border-radius: 999px;
+  margin-bottom: 6px;
+}
+.style-campus_bright .bubble-tail {
+  background: #ffffff;
+  border-color: #38bdf8;
+}
+.style-campus_bright .subtitle-pill {
+  background:
+    repeating-linear-gradient(180deg, rgba(255,255,255,0.95) 0 32px, rgba(186, 230, 253, 0.55) 32px 34px);
+  color: #1e293b;
+  border: 2.5px solid #38bdf8;
+  border-left: 8px solid #fb923c;
+  border-radius: 14px;
+  box-shadow: 0 10px 24px rgba(15, 23, 42, 0.22);
+  text-shadow: none;
+}
+.style-campus_bright .title-card-inner {
+  background: rgba(255, 255, 255, 0.94);
+  color: #0f172a;
+  border: 4px solid #38bdf8;
+  border-radius: 30px;
+  box-shadow: 0 20px 50px rgba(14, 165, 233, 0.28);
+}
+.style-campus_bright .title-kicker { color: #fb923c; }
+.style-campus_bright .title-author { color: #0369a1; }
+
+
+/* ---------- 7. mystery_noir (Mystery Noir Spotlight) ---------- */
+.style-mystery_noir .bg-slide {
+  filter: contrast(1.24) saturate(0.52) brightness(0.80) hue-rotate(-6deg);
+}
+.style-mystery_noir .stage-frame {
+  box-shadow:
+    inset 0 0 180px rgba(2, 6, 23, 0.84),
+    inset 0 0 0 3px rgba(245, 158, 11, 0.30);
+}
+.style-mystery_noir .scene-badge {
+  top: 34px;
+  left: 42px;
+  background: rgba(15, 23, 42, 0.88);
+  color: #fbbf24;
+  border: 1.5px solid #f59e0b;
+  border-left: 6px solid #f59e0b;
+  border-radius: 3px;
+  font-family: "Courier New", "SF Mono", "Nunito", monospace;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  font-size: 19px;
+}
+.style-mystery_noir .speech-bubble {
+  background: rgba(15, 23, 38, 0.92);
+  color: #f8fafc;
+  border: 2px solid rgba(245, 158, 11, 0.72);
+  border-radius: 8px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.65), 0 0 18px rgba(245, 158, 11, 0.16);
+}
+.style-mystery_noir .speech-bubble.thought {
+  background: rgba(23, 30, 48, 0.88);
+  border-style: dashed;
+  color: #e2e8f0;
+}
+.style-mystery_noir .bubble-speaker {
+  color: #fbbf24;
+  font-family: "Courier New", "SF Mono", "Nunito", monospace;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+.style-mystery_noir .bubble-tail {
+  background: rgba(15, 23, 38, 0.94);
+  border-color: rgba(245, 158, 11, 0.72);
+}
+.style-mystery_noir .subtitle-pill {
+  background: rgba(9, 13, 22, 0.90);
+  color: #fef3c7;
+  border: 1.5px solid rgba(245, 158, 11, 0.55);
+  border-radius: 6px;
+  font-family: "Nunito", "Courier New", sans-serif;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.65);
+}
+.style-mystery_noir .title-card-inner {
+  background: rgba(9, 13, 22, 0.90);
+  color: #f8fafc;
+  border: 2px solid #f59e0b;
+  border-radius: 6px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.8);
+}
+.style-mystery_noir .title-kicker { color: #fbbf24; font-family: "Courier New", monospace; letter-spacing: 0.22em; }
+.style-mystery_noir .title-author { color: #cbd5e1; }
+
+
+/* ---------- 8. magic_fantasy (Enchanted Magic Fantasy) ---------- */
+.style-magic_fantasy .bg-slide {
+  filter: saturate(1.24) contrast(1.06) brightness(0.95);
+}
+.style-magic_fantasy .stage-frame {
+  box-shadow:
+    inset 0 0 0 6px rgba(251, 191, 36, 0.55),
+    inset 0 0 0 14px rgba(46, 16, 101, 0.55),
+    inset 0 0 110px rgba(59, 7, 100, 0.52);
+  background:
+    radial-gradient(circle at 12% 14%, rgba(251, 191, 36, 0.18), transparent 28%),
+    radial-gradient(circle at 88% 14%, rgba(192, 132, 252, 0.20), transparent 30%);
+}
+.style-magic_fantasy .scene-badge {
+  top: 34px;
+  left: 42px;
+  background: linear-gradient(135deg, rgba(46, 16, 101, 0.90), rgba(88, 28, 135, 0.88));
+  color: #fde68a;
+  border: 2px solid #fbbf24;
+  border-radius: 999px;
+  box-shadow: 0 0 22px rgba(251, 191, 36, 0.36);
+}
+.style-magic_fantasy .scene-badge::before { content: "✦ "; color: #fbbf24; }
+.style-magic_fantasy .scene-badge::after { content: " ✦"; color: #fbbf24; }
+.style-magic_fantasy .speech-bubble {
+  background: linear-gradient(180deg, #fffbf0 0%, #f7e6c4 100%);
+  color: #2e1065;
+  border: 3px solid #d97706;
+  outline: 2px solid rgba(251, 191, 36, 0.55);
+  outline-offset: -7px;
+  border-radius: 26px 26px 26px 26px;
+  box-shadow: 0 0 30px rgba(251, 191, 36, 0.36), 0 14px 32px rgba(46, 16, 101, 0.35);
+}
+.style-magic_fantasy .speech-bubble.thought {
+  background: linear-gradient(180deg, #faf5ff 0%, #ede9fe 100%);
+  border-color: #7c3aed;
+  outline-color: rgba(167, 139, 250, 0.6);
+}
+.style-magic_fantasy .bubble-speaker {
+  color: #7c3aed;
+  font-weight: 900;
+}
+.style-magic_fantasy .bubble-speaker::before { content: "✦ "; color: #d97706; }
+.style-magic_fantasy .bubble-tail {
+  background: #f7e6c4;
+  border-color: #d97706;
+}
+.style-magic_fantasy .subtitle-pill {
+  background: linear-gradient(135deg, rgba(30, 12, 68, 0.90), rgba(59, 18, 108, 0.90));
+  color: #fef3c7;
+  border: 2px solid #fbbf24;
+  border-radius: 999px;
+  box-shadow: 0 0 26px rgba(167, 139, 250, 0.40);
+}
+.style-magic_fantasy .title-card-inner {
+  background: linear-gradient(160deg, rgba(30, 12, 68, 0.90), rgba(76, 29, 149, 0.88));
+  color: #fef3c7;
+  border: 3px solid #fbbf24;
+  border-radius: 28px;
+  box-shadow: 0 0 60px rgba(251, 191, 36, 0.42);
+}
+.style-magic_fantasy .title-kicker { color: #fbbf24; }
+.style-magic_fantasy .title-author { color: #e9d5ff; }
+
+
+/* ---------- 9. retro_pixel_arcade (Retro Pixel Arcade) ---------- */
+.style-retro_pixel_arcade .bg-slide {
+  filter: contrast(1.14) saturate(1.24) brightness(0.96);
+}
+.style-retro_pixel_arcade .stage-frame {
+  box-shadow:
+    inset 0 0 0 8px #0f172a,
+    inset 0 0 0 14px #6366f1,
+    inset 0 0 0 18px #facc15;
+  background:
+    repeating-linear-gradient(0deg, rgba(15, 23, 42, 0.10) 0 2px, transparent 2px 5px);
+}
+.style-retro_pixel_arcade .stage-frame::after {
+  content: "♥♥♥  ARCADE";
+  position: absolute;
+  top: 32px;
+  right: 38px;
+  background: #1e1b4b;
+  color: #facc15;
+  border: 4px solid #f8fafc;
+  box-shadow: 0 0 0 4px #0f172a;
+  padding: 6px 16px;
+  font-family: "SF Mono", "Courier New", monospace;
+  font-size: 18px;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+}
+.style-retro_pixel_arcade .scene-badge {
+  top: 32px;
+  left: 38px;
+  background: #1e1b4b;
+  color: #38bdf8;
+  border: 4px solid #f8fafc;
+  border-radius: 0;
+  box-shadow: 0 0 0 4px #0f172a, 8px 8px 0 #0f172a;
+  font-family: "SF Mono", "Courier New", monospace;
+  text-transform: uppercase;
+  font-size: 19px;
+}
+.style-retro_pixel_arcade .speech-bubble {
+  background: #1e1b4b;
+  color: #f8fafc;
+  border: 4px solid #f8fafc;
+  border-radius: 0;
+  box-shadow:
+    inset 0 0 0 4px #4f46e5,
+    0 0 0 4px #0f172a,
+    10px 10px 0 rgba(15, 23, 42, 0.85);
+}
+.style-retro_pixel_arcade .speech-bubble::after {
+  content: "▼";
+  position: absolute;
+  right: 18px;
+  bottom: 10px;
+  color: #facc15;
+  font-size: 18px;
+}
+.style-retro_pixel_arcade .speech-bubble.thought {
+  background: #312e81;
+  border-color: #a5b4fc;
+}
+.style-retro_pixel_arcade .bubble-speaker {
+  color: #facc15;
+  font-family: "SF Mono", "Courier New", monospace;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+.style-retro_pixel_arcade .bubble-tail {
+  background: #1e1b4b;
+  border-width: 4px;
+  border-color: #f8fafc;
+  border-radius: 0;
+}
+.style-retro_pixel_arcade .subtitle-pill {
+  background: #0f172a;
+  color: #f8fafc;
+  border: 4px solid #facc15;
+  border-radius: 0;
+  box-shadow: 0 0 0 4px #0f172a, 8px 8px 0 rgba(0, 0, 0, 0.72);
+  font-family: "Nunito", "SF Mono", sans-serif;
+}
+.style-retro_pixel_arcade .title-card-inner {
+  background: #1e1b4b;
+  color: #f8fafc;
+  border: 6px solid #f8fafc;
+  border-radius: 0;
+  box-shadow: 0 0 0 6px #0f172a, 14px 14px 0 #6366f1;
+}
+.style-retro_pixel_arcade .title-kicker { color: #facc15; font-family: "SF Mono", monospace; }
+.style-retro_pixel_arcade .title-author { color: #93c5fd; }
+
+
+/* ---------- 10. stage_puppet_theater (Velvet Puppet Stage Theater) ---------- */
+.style-stage_puppet_theater .bg-slide {
+  filter: contrast(1.06) saturate(1.10) brightness(0.96);
+}
+.style-stage_puppet_theater .stage-frame {
+  box-shadow: inset 0 0 120px rgba(45, 6, 12, 0.45);
+}
+.style-stage_puppet_theater .actor-img {
+  filter: drop-shadow(0 18px 0 rgba(20, 8, 8, 0.12)) drop-shadow(8px 14px 16px rgba(15, 4, 6, 0.52));
+}
+.style-stage_puppet_theater .scene-badge {
+  top: 28px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(180deg, #7f1d1d 0%, #450a0a 100%);
+  color: #fde68a;
+  border: 2.5px solid #eab308;
+  border-radius: 999px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.55);
+  padding: 8px 28px;
+  letter-spacing: 0.10em;
+}
+.style-stage_puppet_theater .speech-bubble {
+  background: linear-gradient(180deg, #fffdf7 0%, #fef3c7 100%);
+  color: #450a0a;
+  border: 3.5px solid #991b1b;
+  outline: 2px solid #eab308;
+  outline-offset: -7px;
+  border-radius: 22px;
+  box-shadow: 0 14px 32px rgba(45, 6, 12, 0.42);
+}
+.style-stage_puppet_theater .speech-bubble.thought {
+  background: #fffbeb;
+  border-style: dashed;
+  border-color: #b45309;
+}
+.style-stage_puppet_theater .bubble-speaker {
+  color: #991b1b;
+  font-weight: 900;
+  letter-spacing: 0.06em;
+}
+.style-stage_puppet_theater .bubble-speaker::before { content: "★ "; color: #eab308; }
+.style-stage_puppet_theater .bubble-tail {
+  background: #fef3c7;
+  border-color: #991b1b;
+}
+.style-stage_puppet_theater .subtitle-pill {
+  background: linear-gradient(180deg, rgba(127, 29, 29, 0.94), rgba(69, 10, 10, 0.95));
+  color: #fef3c7;
+  border: 2.5px solid #eab308;
+  border-radius: 14px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.62);
+}
+.style-stage_puppet_theater .title-card-inner {
+  background: linear-gradient(180deg, rgba(127, 29, 29, 0.94), rgba(69, 10, 10, 0.95));
+  color: #fef3c7;
+  border: 4px solid #eab308;
+  border-radius: 24px;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.72);
+}
+.style-stage_puppet_theater .title-kicker { color: #facc15; letter-spacing: 0.18em; }
+.style-stage_puppet_theater .title-author { color: #fde68a; }

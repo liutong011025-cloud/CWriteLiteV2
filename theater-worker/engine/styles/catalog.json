@@ -1,0 +1,265 @@
+{
+  "version": 1,
+  "styles": [
+    {
+      "id": "watercolor_storybook",
+      "name_en": "Watercolor Storybook",
+      "tagline": "Warm parchment vignette, hand-drawn cream speech bubbles, sunlit motes, and cheerful storybook warmth.",
+      "best_for": [
+        "animal fables",
+        "friendship stories",
+        "heartwarming children's tales",
+        "nature and woodland adventures"
+      ],
+      "palette": {
+        "primary": "#d97706",
+        "secondary": "#fef3c7",
+        "ink": "#3b2314",
+        "accent": "#f59e0b",
+        "stage_tint": "rgba(255, 241, 214, 0.14)"
+      },
+      "default_transition": "crossfade",
+      "default_fx": ["sun_motes"],
+      "bgm_style": "storybook_cheerful",
+      "transition_sfx": "bubble-pop",
+      "accent_sfx": "soft-chime",
+      "gait": "bouncy",
+      "bubble_shape": "painterly",
+      "letterbox": false
+    },
+    {
+      "id": "nostalgic_cinema",
+      "name_en": "Nostalgic 16mm Cinema",
+      "tagline": "16mm film grain, 2.2:1 cinema letterbox bars, warm-to-cool grading, rising dust motes, and tender piano pad.",
+      "best_for": [
+        "family memories",
+        "coming-of-age stories",
+        "bittersweet or emotional drama",
+        "growing up and remembrance"
+      ],
+      "palette": {
+        "primary": "#b45309",
+        "secondary": "#fde68a",
+        "ink": "#1c1917",
+        "accent": "#e7a95e",
+        "stage_tint": "rgba(180, 120, 60, 0.12)"
+      },
+      "default_transition": "dip_black",
+      "default_fx": ["film_grain", "rising_steam"],
+      "bgm_style": "nostalgic_piano",
+      "transition_sfx": "soft-chime",
+      "accent_sfx": "heartbeat",
+      "gait": "gentle",
+      "bubble_shape": "cinema_card",
+      "letterbox": true
+    },
+    {
+      "id": "scifi_holo",
+      "name_en": "Sci-Fi Hologram HUD",
+      "tagline": "Cyber twilight rim glow, frosted-glass HUD speech cards with corner brackets, scanlines, and floating data particles.",
+      "best_for": [
+        "future cities and 2050",
+        "AI companions and robots",
+        "space planets and exploration",
+        "technology dilemmas"
+      ],
+      "palette": {
+        "primary": "#06b6d4",
+        "secondary": "#0c1f3a",
+        "ink": "#ecfeff",
+        "accent": "#38bdf8",
+        "stage_tint": "rgba(6, 182, 212, 0.14)"
+      },
+      "default_transition": "crossfade",
+      "default_fx": ["holo_scanlines", "data_particles"],
+      "bgm_style": "scifi_synth",
+      "transition_sfx": "ai-ping",
+      "accent_sfx": "ai-alert",
+      "gait": "glide",
+      "bubble_shape": "holo_hud",
+      "letterbox": false
+    },
+    {
+      "id": "comic_pop",
+      "name_en": "Comic Pop Panel",
+      "tagline": "Ben-Day halftone corners, bold ink comic borders, tilted energetic bubbles, and radial speed-lines.",
+      "best_for": [
+        "humorous adventures",
+        "energetic kids' stories",
+        "playful classroom or home discoveries",
+        "action beats and comedic surprises"
+      ],
+      "palette": {
+        "primary": "#ef4444",
+        "secondary": "#fde047",
+        "ink": "#111827",
+        "accent": "#3b82f6",
+        "stage_tint": "rgba(253, 224, 71, 0.08)"
+      },
+      "default_transition": "comic_wipe",
+      "default_fx": ["comic_speedlines"],
+      "bgm_style": "comic_upbeat",
+      "transition_sfx": "comic-pop",
+      "accent_sfx": "bubble-pop",
+      "gait": "energetic",
+      "bubble_shape": "comic",
+      "letterbox": false
+    },
+    {
+      "id": "ink_poetic",
+      "name_en": "Ink Wash Poetic Essay",
+      "tagline": "Rice-paper wash texture, soft ink-mist border, drifting petals and plum-rain threads, and red-seal stamp accent.",
+      "best_for": [
+        "lyrical essays and poetic reflections",
+        "seasons and Jiangnan watertown courtyards",
+        "art, color, and quiet philosophical pieces",
+        "contemplative literary stories"
+      ],
+      "palette": {
+        "primary": "#334155",
+        "secondary": "#f8f5ee",
+        "ink": "#1e293b",
+        "accent": "#b91c1c",
+        "stage_tint": "rgba(241, 236, 224, 0.14)"
+      },
+      "default_transition": "ink_wash",
+      "default_fx": ["plum_rain_petals"],
+      "bgm_style": "ink_pentatonic",
+      "transition_sfx": "soft-chime",
+      "accent_sfx": "soft-chime",
+      "gait": "serene",
+      "bubble_shape": "scroll_minimal",
+      "letterbox": false
+    },
+    {
+      "id": "campus_bright",
+      "name_en": "Bright Campus Sketchbook",
+      "tagline": "Warm classroom sunbeams, sketchbook washi-tape corners, clean pastel rounded bubbles, and upbeat acoustic mood.",
+      "best_for": [
+        "school life and classrooms",
+        "art or music competitions",
+        "homework, studios, and workshops",
+        "peer and teacher everyday moments"
+      ],
+      "palette": {
+        "primary": "#0ea5e9",
+        "secondary": "#ffffff",
+        "ink": "#1e293b",
+        "accent": "#fb923c",
+        "stage_tint": "rgba(255, 250, 228, 0.10)"
+      },
+      "default_transition": "crossfade",
+      "default_fx": ["sun_motes"],
+      "bgm_style": "campus_acoustic",
+      "transition_sfx": "bubble-pop",
+      "accent_sfx": "soft-chime",
+      "gait": "lively",
+      "bubble_shape": "pastel_rounded",
+      "letterbox": false
+    },
+    {
+      "id": "mystery_noir",
+      "name_en": "Mystery Noir Spotlight",
+      "tagline": "Volumetric moving spotlight cone, deep noir vignette, window rain streaks, and detective dossier typography.",
+      "best_for": [
+        "mysteries and detective puzzles",
+        "lost objects and secret rooms",
+        "tense investigations and eerie discoveries",
+        "conflicts with hidden clues"
+      ],
+      "palette": {
+        "primary": "#f59e0b",
+        "secondary": "#111827",
+        "ink": "#f8fafc",
+        "accent": "#d97706",
+        "stage_tint": "rgba(15, 23, 42, 0.28)"
+      },
+      "default_transition": "iris_circle",
+      "default_fx": ["spotlight_beam", "rain_streaks"],
+      "bgm_style": "mystery_pulse",
+      "transition_sfx": "clock-tick",
+      "accent_sfx": "heartbeat",
+      "gait": "measured",
+      "bubble_shape": "noir_dossier",
+      "letterbox": false
+    },
+    {
+      "id": "magic_fantasy",
+      "name_en": "Enchanted Magic Fantasy",
+      "tagline": "Enchanted fireflies, swirling golden arcane runes, gold-trimmed parchment scroll bubbles, and starlight chimes.",
+      "best_for": [
+        "dragons and mythical creatures",
+        "magic tokens, spells, and portals",
+        "fantasy quests and enchanted forests",
+        "wizards and magic laboratories"
+      ],
+      "palette": {
+        "primary": "#7c3aed",
+        "secondary": "#fef3c7",
+        "ink": "#2e1065",
+        "accent": "#fbbf24",
+        "stage_tint": "rgba(88, 28, 135, 0.14)"
+      },
+      "default_transition": "iris_circle",
+      "default_fx": ["fireflies", "magic_runes"],
+      "bgm_style": "magic_adventure",
+      "transition_sfx": "magic-chime",
+      "accent_sfx": "star-rescue",
+      "gait": "bouncy",
+      "bubble_shape": "arcane_scroll",
+      "letterbox": false
+    },
+    {
+      "id": "retro_pixel_arcade",
+      "name_en": "Retro Pixel Arcade",
+      "tagline": "Crisp RPG double-pixel dialogue box with animated cursor triangle, floating pixel stars, and chiptune charm.",
+      "best_for": [
+        "game worlds and digital quests",
+        "coding or AI puzzles",
+        "level-based playful adventures",
+        "pixel-art inspired stories"
+      ],
+      "palette": {
+        "primary": "#6366f1",
+        "secondary": "#1e1b4b",
+        "ink": "#f8fafc",
+        "accent": "#facc15",
+        "stage_tint": "rgba(30, 27, 75, 0.14)"
+      },
+      "default_transition": "comic_wipe",
+      "default_fx": ["pixel_stars"],
+      "bgm_style": "retro_chiptune",
+      "transition_sfx": "pixel-coin",
+      "accent_sfx": "star-rescue",
+      "gait": "snappy",
+      "bubble_shape": "pixel_rpg",
+      "letterbox": false
+    },
+    {
+      "id": "stage_puppet_theater",
+      "name_en": "Velvet Puppet Stage Theater",
+      "tagline": "Deep-crimson velvet curtains, overhead warm stage spotlights, paper-cutout drop shadows, and theatrical curtain wipes.",
+      "best_for": [
+        "dialogue-heavy plays and scripts",
+        "moral fables and ensemble scenes",
+        "multi-character comedy or drama",
+        "classic theater storytelling"
+      ],
+      "palette": {
+        "primary": "#991b1b",
+        "secondary": "#fffbeb",
+        "ink": "#450a0a",
+        "accent": "#eab308",
+        "stage_tint": "rgba(127, 29, 29, 0.10)"
+      },
+      "default_transition": "curtain_wipe",
+      "default_fx": ["curtain_frame", "sun_motes"],
+      "bgm_style": "theater_acoustic",
+      "transition_sfx": "stage-bell",
+      "accent_sfx": "soft-chime",
+      "gait": "theatrical",
+      "bubble_shape": "playbill",
+      "letterbox": false
+    }
+  ]
+}

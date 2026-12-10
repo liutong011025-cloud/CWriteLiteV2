@@ -51,6 +51,8 @@
     "output",
     "tmp",
     "teacher-build-check",
-    "tests"
+    "tests",
+    "theater-worker",
+    "video-worker.ts"
   ]
 }
